@@ -1,0 +1,12 @@
+# Источники статьи за 24 ноября 2026 года
+
+Тема: заявление председателя парламента Ирана Мохаммад-Багера Галибафа об условиях возвращения к переговорам с США; посредничество Катара; безопасность судоходства в Ормузском проливе.
+
+1. Заявление Галибафа 24 ноября, его позиция о переговорах и перечень отдельных пунктов условий по данным иранских СМИ: [Associated Press](https://apnews.com/article/mideast-iran-gaza-israel-houthis-libya-november-24-2026-ba01cb036a849ba69873da5000ee08d5); [Tasnim](https://www.tasnimnews.ir/en/news/2026/11/24/3756804/qalibaf-no-talks-before-fulfilment-of-iran-s-seven-conditions); [PressTV](https://www.presstv.co.uk/Detail/2026/11/24/781466/parl-speaker-reiterates-no-us-negotiations-until-irans-seven-conditions-fulfilled).
+2. Встречи премьер-министра Катара с Джей Ди Вэнсом и Марко Рубио 23 ноября: [Associated Press](https://apnews.com/article/16e0c2cb05347cfcac068ec4aebb363f). Заявление Аль Тани о продолжающейся работе по снижению напряжённости: [Al Jazeera, 24 ноября](https://www.aljazeera.com/video/newsfeed/2026/11/24/qatar-pm-looks-to-revive-us-iran-talks-after-meeting-rubio).
+3. Данные по трём атакам на выходившие из пролива танкеры 20–21 ноября, семи инцидентам с 16 ноября и отсутствие официального подтверждения версии о минах: [JMIC, Update 116 от 22 ноября 2026 года](https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_116_22-nov.pdf). AP передаёт заявление иранских военных о трёх танкерах, предположительно подорвавшихся на минах: [Associated Press](https://apnews.com/article/mideast-iran-gaza-israel-houthis-libya-november-24-2026-ba01cb036a849ba69873da5000ee08d5).
+4. Фото Галибафа в парламенте 24 ноября: [ICANA / PressTV](https://cdn.presstv.co.uk/Photo/2026/11/23/2264677d-f31d-4bb3-b433-d6c61abe15e7.jpg). Архивное фото пролива: [NASA / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Iss064e046338.jpg), снимок с МКС от 24 марта 2021 года, public domain.
+5. Видео: [интервью Галибафа Al Jazeera от 11 ноября](https://www.youtube.com/watch?v=ygbjOJ4cuTo), архив; [заявление премьера Катара Al Jazeera от 24 ноября](https://www.aljazeera.com/video/newsfeed/2026/11/24/qatar-pm-looks-to-revive-us-iran-talks-after-meeting-rubio).
+
+Редакторская вычитка: в центре статьи одно событие; публично не раскрытые условия не представлены как полный список; версии об атаках на танкеры атрибутированы; общий тон нейтральный, без авторских оценок.
+

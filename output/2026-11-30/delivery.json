@@ -1,0 +1,21 @@
+{
+  "issue_date": "2026-11-30",
+  "timezone": "Europe/Moscow",
+  "status": "sent",
+  "subject": "Новости и речь — 30.11.2026",
+  "sent_at": "2026-11-30T12:32:12+03:00",
+  "attachments_verified_in_sent_message": true,
+  "do_not_resend": true,
+  "files": [
+    {
+      "name": "Новости_2026-11-30.docx",
+      "bytes": 3731645,
+      "sha256": "8ffcabf1e75032b44001231d55bfe75a0130996081c463605d062cb65fb3f152"
+    },
+    {
+      "name": "Речь_2026-11-30.docx",
+      "bytes": 44565,
+      "sha256": "0b174bb008a7c995531db2a1bd7d81922e1c56a9a5f3bba630a0821db06dd7bf"
+    }
+  ]
+}

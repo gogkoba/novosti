@@ -1,0 +1,755 @@
+[
+  {
+    "number": 1,
+    "key": "talks",
+    "title": "Лавров предложил европейским представителям консультации в Москве",
+    "sources": [
+      "https://max.ru/MID_Russia/AaIpKY-aUDo",
+      "https://www.interfax.ru/russia/1132163",
+      "https://www.interfax.ru/russia/1132149"
+    ],
+    "photo": {
+      "key": "talks",
+      "url": "https://www.interfax.ru/ftproot/textphotos/2026/11/30/lav1200.jpg",
+      "caption": "Сергей Лавров. Фото Артёма Геодакяна / ТАСС, из материала «Интерфакса».",
+      "size": [
+        1200,
+        671
+      ],
+      "format": "JPEG",
+      "sha256": "efa5e606796d2f096e5c0f71fa8d26c2d0ce8102e0e45e0cc1470002af2dc93a"
+    },
+    "videos": [
+      {
+        "label": "Смежное: Лавров о контактах с Европой, «Комсомольская правда», 25.11.2026",
+        "url": "https://rutube.ru/video/6b080a2d18f81393d542f2e679d6d728/"
+      },
+      {
+        "label": "Смежное: выступление Лаврова 26 ноября, опубликовано 27.11.2026",
+        "url": "https://rutube.ru/video/af9a1f2caf0e90bdd547bdce238ac2b4/"
+      },
+      {
+        "label": "Смежное: разговор Лаврова и Рубио, WEB НОВОСТИ, 25.11.2026",
+        "url": "https://rutube.ru/video/3237deb8e03674ddd23ba71eac8b5e16/"
+      }
+    ]
+  },
+  {
+    "number": 2,
+    "key": "attacks",
+    "title": "При атаке на предприятие в Калуге погиб мужчина",
+    "sources": [
+      "https://www.interfax.ru/russia/1132195",
+      "https://www.interfax.ru/russia/1132209"
+    ],
+    "photo": {
+      "key": "attacks",
+      "url": "https://n1s1.hsmedia.ru/06/6a/12/066a12fdbad3aa266ea8efd27f6db8e1/656x437_1:5513_473d4cf683cdec62ab89c775ae6c7332@2560x1703_0xXihxzjop_5710035920232795292.jpg",
+      "caption": "Беспилотный аппарат в небе. Тематическое фото Олега Фёдорова / CHITA.RU, не изображает нынешнюю атаку на Калугу.",
+      "size": [
+        656,
+        437
+      ],
+      "format": "JPEG",
+      "sha256": "2ffcc53256892e8a87b0f791676e20e481da5453e8515fe943715f9f92ca2663"
+    },
+    "videos": [
+      {
+        "label": "Архив: прежняя атака на Московский регион, Москва 24, 24.11.2026",
+        "url": "https://www.m24.ru/videos/24112026/968179"
+      },
+      {
+        "label": "Архив: ночная сводка по Москве, Москва 24, 17.11.2026",
+        "url": "https://www.m24.ru/videos/17112026/965275"
+      },
+      {
+        "label": "Архив: атака на Московский регион, Москва 24, 16.11.2026",
+        "url": "https://www.m24.ru/amp/videos/16112026/964813"
+      }
+    ]
+  },
+  {
+    "number": 3,
+    "key": "strikes",
+    "title": "Минобороны сообщило об ударах по военным предприятиям и сухогрузу",
+    "sources": [
+      "https://max.ru/morf/AaIqyqj_b6k",
+      "https://www.interfax.ru/world/1132200",
+      "https://www.interfax.ru/russia/1132199",
+      "https://www.interfax.ru/russia/1132198",
+      "https://www.interfax.ru/russia/1132197"
+    ],
+    "photo": {
+      "key": "strikes",
+      "url": "https://cdnn21.imgria.ru/images/07e9/04/17/2012885278_0:42:2159:1256_1920x1080_80_0_0_de7b615c9eb4032ce52ee47152b3f1c6.jpg",
+      "size": [
+        1920,
+        1080
+      ],
+      "caption": "Беспилотный аппарат «Герань». Архивное фото РИА Новости, не кадр нынешних ударов.",
+      "sha256": "b353db31547bb9d38e4a8414054d997a281afa38e2980dc7dfd5391e7cc11f03"
+    },
+    "videos": [
+      {
+        "label": "Смежное: работа ТОС-2, Минобороны России, 29.11.2026",
+        "url": "https://rutube.ru/video/c19908c5fae311fa0a9b874c11559d75/"
+      },
+      {
+        "label": "Смежное: работа зенитчиков, ТАСС, 29.11.2026",
+        "url": "https://rutube.ru/video/1ba15a33ca1f229247be3191bf6dea25/"
+      },
+      {
+        "label": "Архив: работа расчётов «Гераней», Минобороны России, 29.06.2026",
+        "url": "https://rutube.ru/video/dca7a0956cf54d9c6a89971724992558/"
+      }
+    ]
+  },
+  {
+    "number": 4,
+    "key": "opec",
+    "title": "ОПЕК+ отложила решение об уровнях добычи на 2027 год",
+    "sources": [
+      "https://www.opec.org/pr-detail/2063628-29-november-2026.html",
+      "https://www.opec.org/pr-detail/2055623-29-november-2026.html",
+      "https://www.interfax.ru/business/1132147",
+      "https://www.interfax.ru/business/1132135",
+      "https://www.interfax.ru/business/1132134"
+    ],
+    "photo": {
+      "key": "opec",
+      "url": "https://www.interfax.ru/ftproot/textphotos/2026/11/29/anovakopec1200.jpg",
+      "caption": "Александр Новак. Фото из сообщения «Интерфакса» об итогах встречи ОПЕК+.",
+      "size": [
+        1200,
+        675
+      ],
+      "format": "JPEG",
+      "sha256": "e7af1b52254a968165f2fcf53462b7a79bb174780a3dd44d54c8a71ab7635aea"
+    },
+    "videos": [
+      {
+        "label": "Встреча министров ОПЕК+, Первый Новостной, 29.11.2026",
+        "url": "https://rutube.ru/video/51e0092c8d5fc1fee7dd9b65736efa13/"
+      },
+      {
+        "label": "Архив: Новак о решениях ОПЕК+, 03.09.2026",
+        "url": "https://rutube.ru/video/d980502677308c1f50b5247342820ef2/"
+      },
+      {
+        "label": "Архив: Новак о сотрудничестве с ОПЕК+, клуб «Валдай», 02.10.2019",
+        "url": "https://ru.valdaiclub.com/multimedia/video/aleksandr-novak-o-sotrudnichestve-rossii-s-opek"
+      }
+    ]
+  },
+  {
+    "number": 5,
+    "key": "armenia",
+    "title": "Пашинян заявил, что Армения не нуждается в российской базе",
+    "sources": [
+      "https://www.rbc.ru/politics/29/11/2026/6b0c84e07a7636556c120d51",
+      "https://news.am/ru/video/1077983",
+      "https://www.interfax.ru/world/1132148"
+    ],
+    "photo": {
+      "key": "armenia",
+      "url": "https://www.primeminister.am/files/key_persons/1_sm2.jpg",
+      "size": [
+        1670,
+        1113
+      ],
+      "caption": "Никол Пашинян. Официальный портрет с сайта премьер-министра Армении.",
+      "sha256": "594d9eaf284d109fd5db0834d16cb6c140dfbcabba8fe272eaa58003d6536065"
+    },
+    "videos": [
+      {
+        "label": "Интервью Пашиняна, NEWS.am, 29.11.2026",
+        "url": "https://news.am/ru/video/1077983"
+      },
+      {
+        "label": "Архив: беседа Путина и Пашиняна, Кремль, 01.09.2026",
+        "url": "https://www.youtube.com/watch?v=kASojAryt-Q"
+      },
+      {
+        "label": "Архив: российско-армянские переговоры, Кремль, 01.04.2026",
+        "url": "https://www.youtube.com/watch?v=lPPizjod4PI"
+      }
+    ]
+  },
+  {
+    "number": 6,
+    "key": "spain",
+    "title": "Народная партия победила на парламентских выборах в Испании",
+    "sources": [
+      "https://efe.com/espana/2026-11-29/elecciones-29n-en-directo-efe/",
+      "https://www.interfax.ru/world/1132194"
+    ],
+    "photo": {
+      "key": "spain",
+      "url": "https://www.interfax.ru/ftproot/textphotos/2026/11/30/sp1200.jpg",
+      "caption": "Сторонники Народной партии. Фото Aldara Zarraoa / Getty Images из материала «Интерфакса» об итогах выборов.",
+      "size": [
+        1200,
+        675
+      ],
+      "format": "JPEG",
+      "sha256": "7e54e334715f5a553c4a08f5748cc7ce0f38ed6b7d1eb2a9bcdce7fac2d89226"
+    },
+    "videos": [
+      {
+        "label": "Фейхоо объявляет о победе, Al Jazeera, 30.11.2026",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/spains-feijoo-claims-election-victory-calls-for-decisive"
+      },
+      {
+        "label": "Смежное: последний день кампании, Euronews, 28.11.2026",
+        "url": "https://ru.euronews.com/video/2026/11/28/spain-election-day-silence-before-vote"
+      },
+      {
+        "label": "Смежное: заключительные дебаты, Euronews, 27.11.2026",
+        "url": "https://ru.euronews.com/video/2026/11/27/quadruple-debate-spain"
+      }
+    ]
+  },
+  {
+    "number": 7,
+    "key": "iran_coast",
+    "title": "Иран заявил о подготовке войск к прорыву морской блокады",
+    "sources": [
+      "https://www.interfax.ru/world/1132233"
+    ],
+    "photo": {
+      "key": "iran_coast",
+      "url": "https://cdn.jwplayer.com/v2/media/Jm6CiC5D/poster.jpg?width=1920",
+      "caption": "Иранские учения в Ормузском проливе. Архивный кадр из видео The National, февраль 2026 года.",
+      "size": [
+        1920,
+        1080
+      ],
+      "format": "JPEG",
+      "sha256": "d5ce0205c5fb017e67fcdfc16db8b2ed6209be48b18042b14b56fc2d515614f5"
+    },
+    "videos": [
+      {
+        "label": "Архив: иранские учения в Ормузском проливе, The National, 16.02.2026",
+        "url": "https://www.thenationalnews.com/video/Jm6CiC5D/iran-conducts-military-drills-in-strait-of-hormuz/"
+      },
+      {
+        "label": "Архив: инцидент с танкером в проливе, Первый канал, 01.03.2026",
+        "url": "https://rutube.ru/video/ab4ff825417120db1a837d9a3ecab3fd/"
+      },
+      {
+        "label": "Архив: американские удары по Ирану, Al Jazeera, 14.07.2026",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/7/14/us-military-releases-video-of-its-latest-strikes-on-iran"
+      }
+    ]
+  },
+  {
+    "number": 8,
+    "key": "hormuz",
+    "title": "В Ормузском проливе насчитали не менее 17 атак на суда",
+    "sources": [
+      "https://www.ukmto.org/",
+      "https://www.interfax.ru/world/1132208",
+      "https://www.interfax.ru/business/1132205"
+    ],
+    "photo": {
+      "key": "hormuz",
+      "url": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/11/29/thumbs_b_c_bc7335f04c270cc428d9681a97365575.jpg",
+      "caption": "Район Ормузского пролива. Тематический снимок из сообщения агентства Anadolu от 29 ноября 2026 года.",
+      "size": [
+        864,
+        486
+      ],
+      "format": "JPEG",
+      "sha256": "607f7dea3009336639f4893577fa51a9be7187d1e5388b5f772145efcd1e9ddf"
+    },
+    "videos": [
+      {
+        "label": "Архив: другое сообщение Ирана о танкерах, Al Jazeera, опубликовано 23.11.2026",
+        "url": "https://www.youtube.com/watch?v=JO-rxaBlbOk"
+      },
+      {
+        "label": "Архив: другой инцидент с танкерами, Al Jazeera, 24.11.2026",
+        "url": "https://www.youtube.com/watch?v=lnBNqFRGmDs"
+      },
+      {
+        "label": "Архив: судоходство и посредничество Катара, Euronews, 30.10.2026",
+        "url": "https://ru.euronews.com/video/2026/10/30/tankery-pod-udarom-iran-blokiruet-ormuzskij-proliv-vo-vremya-kriticheskoj-missii-katarskih"
+      }
+    ]
+  },
+  {
+    "number": 9,
+    "key": "starlink",
+    "title": "SpaceX отвергла сообщение об использовании Ираном Starlink против США",
+    "sources": [
+      "https://www.nur.kz/world/2462604-spacex-otreagirovala-na-informaciyu-smi-ob-ispolzovanii-iranom-starlink-dlya-atak-ssha/",
+      "https://www.interfax.ru/world/1132172",
+      "https://www.interfax.ru/world/1132146"
+    ],
+    "photo": {
+      "key": "starlink",
+      "url": "https://cdn.nur.kz/images/1200x675/2eca28c9b59bf1cd078d9c10586ead97.jpeg?version=1",
+      "caption": "Здание компании SpaceX. Тематическое фото из материала NUR.KZ.",
+      "size": [
+        1200,
+        675
+      ],
+      "format": "JPEG",
+      "sha256": "9e6350482e9cd200614daa44ec3001a82058b80fe33f3d599f22e5a35dc5ef9c"
+    },
+    "videos": [
+      {
+        "label": "Смежное: изложение оспариваемой публикации, Kompas.com, 29.11.2026",
+        "url": "https://www.youtube.com/watch?v=RlJ6w0WSVU4"
+      },
+      {
+        "label": "Архив: Starlink и связь в Иране, кадры AP от 14.01.2026",
+        "url": "https://www.youtube.com/watch?v=XFN-shbEVUg"
+      },
+      {
+        "label": "Архив: помехи спутниковому интернету в Иране, Haqeeqat TV, 12.01.2026",
+        "url": "https://www.youtube.com/watch?v=KioZSsDwtps"
+      }
+    ]
+  },
+  {
+    "number": 10,
+    "key": "awacs",
+    "title": "НАТО временно разместило самолёт радиолокационного наблюдения в Литве",
+    "sources": [
+      "https://www.interfax.ru/world/1132234"
+    ],
+    "photo": {
+      "key": "awacs",
+      "url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/2310/899674/DOD_109926282.0000001/1000w_q95.jpg",
+      "caption": "Самолёт AWACS на авиабазе Шяуляй. Архивный кадр NATO / DVIDS, сентябрь 2023 года.",
+      "size": [
+        999,
+        562
+      ],
+      "format": "JPEG",
+      "sha256": "b4b2b48ffda61bd6b361150917c9f0c7aa0190e129534a124937f3afee88d1c3"
+    },
+    "videos": [
+      {
+        "label": "Архив: AWACS в Литве, NATO / DVIDS, кадры 30.09.2023",
+        "url": "https://www.dvidshub.net/video/899674/nato-awacs-deploys-lithuania"
+      },
+      {
+        "label": "Архив: полёт AWACS, AFN / DVIDS, кадры 11.12.2025",
+        "url": "https://www.dvidshub.net/video/991942/mission-minute-nato-forces-fly-awacs-support-operation-eastern-sentry"
+      },
+      {
+        "label": "Архив: работа экипажа AWACS, NATO / DVIDS, опубликовано 14.02.2024",
+        "url": "https://www.dvidshub.net/video/912832/nato-awacs-aircraft-takes-skies-with-all-female-crew"
+      }
+    ]
+  },
+  {
+    "number": 11,
+    "key": "golden",
+    "title": "SpaceX запустила военные спутники в миссии USSF-380",
+    "sources": [
+      "https://www.vedomosti.ru/technology/news/2026/11/30/1416442-raketa-falcon",
+      "https://www.interfax.ru/world/1132222",
+      "https://www.spacex.com/launches/ussf380/"
+    ],
+    "photo": {
+      "key": "golden",
+      "url": "https://cdn5.vedomosti.ru/image/2026/9a/m4bnp/original-so2.jpg",
+      "caption": "Ракета Falcon 9. Тематическое фото NASA из материала «Ведомостей», не кадр нынешнего пуска.",
+      "size": [
+        1200,
+        675
+      ],
+      "format": "JPEG",
+      "sha256": "bdb6309bbc68c3649faf158580af0169891fd40e1f8ae8d9955e1b395c2d2328"
+    },
+    "videos": [
+      {
+        "label": "Пуск USSF-380, трансляция Spaceflight Now, 30.11.2026",
+        "url": "https://www.youtube.com/watch?v=IwYSJ4ne7GM"
+      },
+      {
+        "label": "Смежное: другой пуск Falcon 9 — USSF-266, SciNews, 24.11.2026",
+        "url": "https://www.youtube.com/watch?v=mg8K12Udkpc"
+      },
+      {
+        "label": "Смежное: пуск Falcon 9 с Cygnus, SciNews, 29.11.2026",
+        "url": "https://www.youtube.com/watch?v=VhUX4U3E9pI"
+      }
+    ]
+  },
+  {
+    "number": 12,
+    "key": "gagauzia",
+    "title": "Стояногло выиграл выборы главы Гагаузии",
+    "sources": [
+      "https://w.moldpres.md/rus/politika/video-rezultate-preliminare-alexandr-stoianoglo-iese-invingator-in-turul-doi-al-alegerilor-pentru-functia-de-bascan-al-uta-gagauzia",
+      "https://www.interfax.ru/world/1132244"
+    ],
+    "photo": {
+      "key": "gagauzia",
+      "url": "https://w.moldpres.md/uploads/0/images/large/watermark_990a848f8f3e33210195d64d3ffc574d_20241020-mv-stoianoglo-alegeri-20-novyj-razmer_6b0ca13a68ff6.jpg",
+      "caption": "Александр Стояногло на голосовании. Архивный снимок из материала MOLDPRES.",
+      "size": [
+        699,
+        466
+      ],
+      "format": "JPEG",
+      "sha256": "43ab9ad82c93bd267e2bf57e594637c35dd755f5cceb068e982ec9da6ac99bf5"
+    },
+    "videos": [
+      {
+        "label": "Смежное: первый тур голосования, TVP World, 15.11.2026",
+        "url": "https://www.youtube.com/watch?v=84SQZqOY_CQ"
+      },
+      {
+        "label": "Архив: спор о сроках выборов, «Маленькая страна», 04.06.2026",
+        "url": "https://www.youtube.com/watch?v=XVpVFwthjHU"
+      },
+      {
+        "label": "Архив: правила выборов в автономии, TV6 Moldova, 14.07.2026",
+        "url": "https://www.youtube.com/watch?v=QIMb_NFgeTw"
+      }
+    ]
+  },
+  {
+    "number": 13,
+    "key": "israel",
+    "title": "Нетаньяху и Айзенкот не договорились о коалиции",
+    "sources": [
+      "https://ru.euronews.com/2026/11/29/israel-governement-fail-coalition",
+      "https://www.newsru.co.il/israel/29nov2026/vstrecha_705.html",
+      "https://www.interfax.ru/world/1132111"
+    ],
+    "photo": {
+      "key": "israel",
+      "url": "https://images.euronews.com/articles/stories/10/01/31/19/1200x675_cmsv2_f86db291-2478-522d-a9cb-389f6a843e5d-10013119.jpg",
+      "caption": "Биньямин Нетаньяху и Гади Айзенкот. Иллюстрация Euronews к коалиционным переговорам.",
+      "size": [
+        1200,
+        675
+      ],
+      "format": "JPEG",
+      "sha256": "cff73ecebad79e945958d587d9c314a75bc7f11cde2922c876e75076375d4d81"
+    },
+    "videos": [
+      {
+        "label": "Смежное: Айзенкот приглашает «Ликуд», Euronews, 22.11.2026",
+        "url": "https://www.youtube.com/watch?v=Unks-1DYbV8"
+      },
+      {
+        "label": "Смежное: обсуждение коалиционных переговоров, «ЭПИЦЕНТР», 25.11.2026",
+        "url": "https://rutube.ru/video/2b0831158b701923d55d71f7b0dbaa7c/"
+      },
+      {
+        "label": "Смежное: мандат на формирование кабинета, Euronews, опубликовано 10.11.2026",
+        "url": "https://ru.euronews.com/video/2026/11/08/netanyahu-rival-eisenkot-to-be-tasked-with-forming-new-government-following-israeli-electi"
+      }
+    ]
+  },
+  {
+    "number": 14,
+    "key": "houthis",
+    "title": "Хуситы передали Эр-Рияду условия урегулирования через Оман",
+    "sources": [
+      "https://www.chinadailyhk.com/hk/article/643427",
+      "https://www.interfax.ru/world/1132243"
+    ],
+    "photo": {
+      "key": "houthis",
+      "url": "https://www.interfax.ru/aspimg/1132052.jpg",
+      "caption": "Вооружённые люди в Йемене. Архивная иллюстрация «Интерфакса» к сообщениям о конфликте.",
+      "size": [
+        700,
+        450
+      ],
+      "format": "JPEG",
+      "sha256": "06b64f2081cc0130bf8a92c1e004422cff4f76a01c84ad549f9e2822bbb3ff4c"
+    },
+    "videos": [
+      {
+        "label": "Архив: атаки на Саудовскую Аравию, Geo News, 10.11.2026",
+        "url": "https://www.youtube.com/watch?v=eV4lB7Pp-Nk"
+      },
+      {
+        "label": "Архив: удар по Сане, Baku TV, 10.11.2026",
+        "url": "https://www.youtube.com/watch?v=omi5FW5apZ8"
+      },
+      {
+        "label": "Архив: конфликт и Саудовская Аравия, опубликовано 28.10.2026",
+        "url": "https://rutube.ru/video/39b04116bd0603cabdf5ee2253e8ff37/"
+      }
+    ]
+  },
+  {
+    "number": 15,
+    "key": "iaea",
+    "title": "Иран связал допуск инспекторов МАГАТЭ с осуждением ударов",
+    "sources": [
+      "https://aa.com.tr/ru/%D0%BC%D0%B8%D1%80/%D0%B8%D1%80%D0%B0%D0%BD-%D0%BC%D0%B0%D0%B3%D0%B0%D1%82%D1%8D-%D0%BD%D0%B5-%D0%BC%D0%BE%D0%B6%D0%B5%D1%82-%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D1%82%D1%8C-%D0%B8%D0%BD%D1%81%D0%BF%D0%B5%D0%BA%D1%86%D0%B8%D0%B9-%D1%8F%D0%B4%D0%B5%D1%80%D0%BD%D1%8B%D1%85-%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2-%D0%BF%D0%BE%D0%BA%D0%B0-%D0%BD%D0%B5-%D0%BE%D1%81%D1%83%D0%B4%D0%B8%D1%82-%D0%B0%D1%82%D0%B0%D0%BA%D0%B8/4142084",
+      "https://www.interfax.ru/world/1132123"
+    ],
+    "photo": {
+      "key": "iaea",
+      "url": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/11/29/thumbs_b_c_17b1c6d5eb940b0f962c856a3a180a54.jpg",
+      "caption": "Иранский флаг. Тематическое фото агентства Anadolu.",
+      "size": [
+        864,
+        486
+      ],
+      "format": "JPEG",
+      "sha256": "76f955db3424cbab6f817579ee03755f2009e3e973d1fa27dcf37a5433473940"
+    },
+    "videos": [
+      {
+        "label": "Смежное: пресс-конференция Гросси, CRUX, опубликовано 19.11.2026 по Москве",
+        "url": "https://www.youtube.com/watch?v=7vklMJYlln4"
+      },
+      {
+        "label": "Заявление Ирана об инспекциях, Al Arabiya, 29.11.2026",
+        "url": "https://www.youtube.com/watch?v=uuJSscYjOOc"
+      },
+      {
+        "label": "Архив: встреча Гросси и Эслами, кадры AP от 07.05.2024",
+        "url": "https://www.youtube.com/watch?v=xZ22SVh16gY"
+      }
+    ]
+  },
+  {
+    "number": 16,
+    "key": "budget",
+    "title": "Мишустин назвал приоритеты проекта бюджета на 2027–2029 годы",
+    "sources": [
+      "https://max.ru/government_rus/AaIrVQL2YuM",
+      "https://www.interfax.ru/russia/1132230"
+    ],
+    "photo": {
+      "key": "budget",
+      "url": "https://iv.okcdn.ru/videoPreview?id=22182687476388&type=39&idx=0&scl=3&tkn=Sy1BvWbuFfiUePr4utiXnrpTmH8",
+      "caption": "Михаил Мишустин на оперативном совещании, 30 ноября. Кадр из видео правительства России.",
+      "size": [
+        1280,
+        720
+      ],
+      "format": "JPEG",
+      "sha256": "5b9c8cf6765ca74d6377db6253e850b084821525cdf8943fc8012c63dc487e36"
+    },
+    "videos": [
+      {
+        "label": "Совещание с вице-премьерами, правительство России, 30.11.2026",
+        "url": "https://max.ru/government_rus/AaIrVQL2YuM"
+      },
+      {
+        "label": "Смежное: предыдущее совещание Мишустина, ТАСС, 23.11.2026",
+        "url": "https://rutube.ru/video/b8a716b47f4047e1613e4574351dfbb2/"
+      },
+      {
+        "label": "Смежное: другое совещание Мишустина, ТАСС, 09.11.2026",
+        "url": "https://rutube.ru/video/1079c11dcb47dda68351956664f01c96/"
+      }
+    ]
+  },
+  {
+    "number": 17,
+    "key": "grain",
+    "title": "Правительство выделит более 2,8 млрд рублей на закупки зерна",
+    "sources": [
+      "https://xn--90aivcdt6dxbc.xn--p1ai/articles/news/pravitelstvo-podderzhit-selkhoztovaroproizvoditeley-donbassa-i-novorossii/",
+      "https://www.interfax.ru/business/1132216"
+    ],
+    "photo": {
+      "key": "grain",
+      "url": "https://cdn.xn--90aivcdt6dxbc.xn--p1ai/upload/iblock/aa9/udv5uunpz3hhmufasywxnyh4w4unh4fb/0110.jpg",
+      "caption": "Уборка зерна. Тематическое фото портала «Объясняем.рф».",
+      "size": [
+        1920,
+        1148
+      ],
+      "format": "JPEG",
+      "sha256": "a17c64ef6d3e3e7dd0b37768af0c9a0b87dbe05c88fa08e1047099627f78837e"
+    },
+    "videos": [
+      {
+        "label": "Архив: Мишустин на «Золотой осени», правительство России, 07.10.2026",
+        "url": "https://rutube.ru/video/6e494a819ffec5dc75320a4ac9d3c371/"
+      },
+      {
+        "label": "Архив: технологии для аграриев, Первый канал, 01.07.2026",
+        "url": "https://rutube.ru/video/5951e6abff2dc98a6b5643fb6468e88a/"
+      },
+      {
+        "label": "Смежное: другая программа поддержки аграриев, телеканал «Магас», 02.11.2026",
+        "url": "https://rutube.ru/video/e2a58b05dc83bee6c97f115d2df38d38/"
+      }
+    ]
+  },
+  {
+    "number": 18,
+    "key": "gas",
+    "title": "Заполненность европейских газохранилищ снизилась до 65,5%",
+    "sources": [
+      "https://agsi.gie.eu/",
+      "https://www.interfax.ru/world/1132220"
+    ],
+    "photo": {
+      "key": "gas",
+      "url": "https://www.interfax.ru/ftproot/textphotos/2026/11/30/gz1200-1.jpg",
+      "caption": "Газовая инфраструктура. Фото из сообщения «Интерфакса» о европейских запасах.",
+      "size": [
+        1200,
+        713
+      ],
+      "format": "JPEG",
+      "sha256": "f62038c30e5a35bd727d10427606da2a5bac9336f2cc3a578992e3d0499d77b7"
+    },
+    "videos": [
+      {
+        "label": "Смежное: подготовка европейских запасов к зиме, Первый Севастопольский, 02.11.2026",
+        "url": "https://rutube.ru/video/03fc95812c84c6c81b8c07372127d32a/"
+      },
+      {
+        "label": "Архив: газохранилища Чехии, 04.09.2026",
+        "url": "https://rutube.ru/video/469e25a9ca103a6fceb5692c97945afb/"
+      },
+      {
+        "label": "Архив: газовые рынки и хранилища, «Геоэнергетика», 04.11.2024",
+        "url": "https://rutube.ru/video/df347aa038feca8e570cfdd3eeca9d32/"
+      }
+    ]
+  },
+  {
+    "number": 19,
+    "key": "fsb",
+    "title": "ФСБ сообщила о предотвращении нападений в трёх городах",
+    "sources": [
+      "https://news.ru/society/fsb-pokazala-kadry-zaderzhaniya-podrostkov-gotovivshih-terakty-v-treh-gorodah",
+      "https://www.interfax.ru/russia/1132211"
+    ],
+    "photo": {
+      "key": "fsb",
+      "url": "https://cdnn21.imgria.ru/images/07e7/05/03/1869371711_0:154:3072:1882_1920x1080_80_0_0_0d401c14cac6642a14bfe8637036ffb0.jpg",
+      "size": [
+        1920,
+        1080
+      ],
+      "caption": "Сотрудник ФСБ. Архивное фото РИА Новости, не кадр нынешних задержаний.",
+      "sha256": "136de226c2f9d759519d514dc066b58253254f3fdad207e71859b7091b885b05"
+    },
+    "videos": [
+      {
+        "label": "Кадры задержаний, ФСБ / NEWS.ru, 30.11.2026",
+        "url": "https://news.ru/society/fsb-pokazala-kadry-zaderzhaniya-podrostkov-gotovivshih-terakty-v-treh-gorodah"
+      },
+      {
+        "label": "Смежное: другое предотвращённое нападение в Сочи, 26.11.2026",
+        "url": "https://rutube.ru/video/fd604208dc01d8b462d576202d162623/"
+      },
+      {
+        "label": "Смежное: другая операция ФСБ в Ставрополе, «Комсомольская правда», 16.11.2026",
+        "url": "https://rutube.ru/video/e4bd230ed5dda0d2218cc83a2268a893/"
+      }
+    ]
+  },
+  {
+    "number": 20,
+    "key": "myanmar",
+    "title": "Россия и Мьянма начали морскую часть учения «Марумекс-2026»",
+    "sources": [
+      "https://www.interfax.ru/world/1132183"
+    ],
+    "photo": {
+      "key": "myanmar",
+      "url": "https://portnews.ru/upload/news/rtf/28732_mjanma.png",
+      "caption": "Российско-мьянманское учение «Марумекс-2026». Фото из материала ИАА «ПортНьюс» об открытии учения.",
+      "size": [
+        1164,
+        655
+      ],
+      "format": "PNG",
+      "sha256": "2c627baf332fd3c3b04218238a7e6af481bd368ca2adb9e19c0fc05e8fe29275"
+    },
+    "videos": [
+      {
+        "label": "Смежное: открытие «Марумекс-2026», ТАСС, 28.11.2026",
+        "url": "https://rutube.ru/video/7c68689f86c15205f461eefafc354d49/"
+      },
+      {
+        "label": "Архив: другое учение «Марумекс-2025», Минобороны России, 18.11.2025",
+        "url": "https://rutube.ru/video/74532ace14ce7443d712112e2a8e1cc6/"
+      },
+      {
+        "label": "Архив: фрегат «Маршал Шапошников», Минобороны России, 21.02.2026",
+        "url": "https://rutube.ru/video/18a58d7a22ee2a1e9de1ce5d71679828/"
+      }
+    ]
+  },
+  {
+    "number": 21,
+    "key": "oman",
+    "title": "Россия предложила Оману совместный сервис на маршруте «Север — Юг»",
+    "sources": [
+      "https://max.ru/government_rus/AaIoRO9Gd7k",
+      "https://www.interfax.ru/business/1132144"
+    ],
+    "photo": {
+      "key": "oman",
+      "url": "https://i.oneme.ru/i?r=BTFjO43w8Yr1OSJ4tcurq5HisRSpnBuQSiRddVLG1cBPDvy4ePJqkr65xxKnGpLOYvo",
+      "caption": "Российско-оманские переговоры. Фото из сообщения правительства России, 29 ноября.",
+      "size": [
+        1024,
+        688
+      ],
+      "format": "JPEG",
+      "sha256": "1cd83101919823f4fe091fda8268169127683b3a2fb0f0c00c8a2707c74b649c"
+    },
+    "videos": [
+      {
+        "label": "Архив: Никитин о коридоре «Север — Юг», 30.08.2026",
+        "url": "https://rutube.ru/video/d0caecac03bf4376daec40af2c43734d/"
+      },
+      {
+        "label": "Смежное: развитие коридора «Север — Юг», 07.11.2026",
+        "url": "https://rutube.ru/video/ea9aa17dd446f50203038845e34fc579/"
+      },
+      {
+        "label": "Смежное: транспортные и логистические коридоры, «Человеческий капитал», 20.11.2026",
+        "url": "https://rutube.ru/video/e70ef3134d18a46e0ff2db58e7f5f062/"
+      }
+    ]
+  },
+  {
+    "number": 22,
+    "key": "kazakhstan",
+    "title": "Казахстан завершил местные выборы с явкой 58,6%",
+    "sources": [
+      "https://www.gov.kz/org/election/press/news/details/1310298?lang=ru",
+      "https://www.interfax.ru/world/1132128"
+    ],
+    "photo": {
+      "key": "kazakhstan",
+      "url": "https://www.gov.kz/uploads/2026/10/13/f57a77140e129139637b0c4907753a04f720ac5ecba109307941f4c3facbb925_original.5215365.jpeg",
+      "size": [
+        4752,
+        3168
+      ],
+      "caption": "Заседание Центральной избирательной комиссии Казахстана. Архивное фото ЦИК, октябрь 2026 года.",
+      "sha256": "71ac21a1bb31535fd9b23676c1a2b6291f323cef17b021bf5e5ca2f216185c33"
+    },
+    "videos": [
+      {
+        "label": "Смежное: Токаев принимает главу ЦИК, 16.11.2026",
+        "url": "https://www.youtube.com/watch?v=oz9xhII9PSE"
+      },
+      {
+        "label": "Архив: объявление даты местных выборов, 13.10.2026",
+        "url": "https://www.youtube.com/watch?v=pIzLWq-AEtY"
+      },
+      {
+        "label": "Смежное: подготовка участков в Мангистауской области, 12.11.2026",
+        "url": "https://www.youtube.com/watch?v=4uDilrfUH44"
+      }
+    ]
+  }
+]

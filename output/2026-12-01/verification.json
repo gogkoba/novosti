@@ -1,0 +1,311 @@
+{
+  "issue_date": "2026-12-01",
+  "repository": "gogkoba/novosti",
+  "branch": "main",
+  "source_commit": "85b6b5def8a9a825a614f1ee25a709634078e909",
+  "news": 22,
+  "video_links": 66,
+  "unique_videos": 64,
+  "speech_words": 1787,
+  "files": {
+    "Речь_2026-12-01.docx": {
+      "bytes": 44592,
+      "sha256": "7c6f85e485fa50dce646e24461472868b34eb9a5b75d2172b513c44498710eaf",
+      "embedded_images": 0,
+      "distinct_media_parts": 0,
+      "opens": true,
+      "archive_integrity": "ok"
+    },
+    "Новости_2026-12-01.docx": {
+      "bytes": 3246129,
+      "sha256": "0941f287a0b35cb7f1cd1f8b2e30b224485b61c108ad3de49859d216b4c56475",
+      "embedded_images": 22,
+      "distinct_media_parts": 20,
+      "opens": true,
+      "archive_integrity": "ok"
+    }
+  },
+  "layout": {
+    "qa_digest_final": {
+      "pages": 22,
+      "page_checks": [
+        {
+          "page": 1,
+          "heading": [
+            "1. Кушнер сообщил о сближении позиций США и Украины"
+          ],
+          "images": 1,
+          "words": 149,
+          "bottom": 573.3
+        },
+        {
+          "page": 2,
+          "heading": [
+            "2. Путин подписал федеральный бюджет на 2027–2029 годы"
+          ],
+          "images": 1,
+          "words": 126,
+          "bottom": 483.7
+        },
+        {
+          "page": 3,
+          "heading": [
+            "3. Минобороны сообщило об уничтожении 408 беспилотников за ночь"
+          ],
+          "images": 1,
+          "words": 154,
+          "bottom": 582.8
+        },
+        {
+          "page": 4,
+          "heading": [
+            "4. Канада ввела санкции против 41 компании и одного человека"
+          ],
+          "images": 1,
+          "words": 121,
+          "bottom": 548.2
+        },
+        {
+          "page": 5,
+          "heading": [
+            "5. Эстония закрыла автомобильные и пешеходные переходы с Россией"
+          ],
+          "images": 1,
+          "words": 140,
+          "bottom": 550.8
+        },
+        {
+          "page": 6,
+          "heading": [
+            "6. Набиуллина назвала условие отказа от повышения ключевой ставки"
+          ],
+          "images": 1,
+          "words": 126,
+          "bottom": 514.5
+        },
+        {
+          "page": 7,
+          "heading": [
+            "7. Иран заявил о подрыве двух танкеров у берегов Омана"
+          ],
+          "images": 1,
+          "words": 141,
+          "bottom": 519.1
+        },
+        {
+          "page": 8,
+          "heading": [
+            "8. Саудовская Аравия переоборудует газопровод для обхода Ормуза"
+          ],
+          "images": 1,
+          "words": 127,
+          "bottom": 498.6
+        },
+        {
+          "page": 9,
+          "heading": [
+            "9. ФСБ сообщила о предотвращении терактов в двух областях"
+          ],
+          "images": 1,
+          "words": 129,
+          "bottom": 530.3
+        },
+        {
+          "page": 10,
+          "heading": [
+            "10. Путин проведёт переговоры с премьер-министром Пакистана"
+          ],
+          "images": 1,
+          "words": 143,
+          "bottom": 571.6
+        },
+        {
+          "page": 11,
+          "heading": [
+            "11. Лавров подтвердил готовность укреплять союзнические отношения с Арменией"
+          ],
+          "images": 1,
+          "words": 138,
+          "bottom": 513.1
+        },
+        {
+          "page": 12,
+          "heading": [
+            "12. Ким Чен Ын прибыл в Пекин на специальном поезде"
+          ],
+          "images": 1,
+          "words": 142,
+          "bottom": 573.0
+        },
+        {
+          "page": 13,
+          "heading": [
+            "13. Парламент Швеции одобрил назначение Кристерссона премьер-министром"
+          ],
+          "images": 1,
+          "words": 116,
+          "bottom": 540.1
+        },
+        {
+          "page": 14,
+          "heading": [
+            "14. Польша отказалась от дополнительных оборонных займов Евросоюза"
+          ],
+          "images": 1,
+          "words": 131,
+          "bottom": 540.0
+        },
+        {
+          "page": 15,
+          "heading": [
+            "15. В России вступил в силу закон о технологическом сборе"
+          ],
+          "images": 1,
+          "words": 131,
+          "bottom": 580.7
+        },
+        {
+          "page": 16,
+          "heading": [
+            "16. Путин подписал закон о налоге на сверхдоходы горнодобывающих компаний"
+          ],
+          "images": 1,
+          "words": 135,
+          "bottom": 495.1
+        },
+        {
+          "page": 17,
+          "heading": [
+            "17. Правительство утвердило порядок компенсаций жертвам телефонных "
+          ],
+          "images": 1,
+          "words": 131,
+          "bottom": 599.9
+        },
+        {
+          "page": 18,
+          "heading": [
+            "18. В России полностью заработал цифровой профиль иностранного гражданина"
+          ],
+          "images": 1,
+          "words": 129,
+          "bottom": 525.4
+        },
+        {
+          "page": 19,
+          "heading": [
+            "19. ЦБ ограничил операции с криптовалютой для недружественных нерезидентов"
+          ],
+          "images": 1,
+          "words": 132,
+          "bottom": 530.3
+        },
+        {
+          "page": 20,
+          "heading": [
+            "20. Росатом рассчитывает начать второй блок «Пакш-2» летом 2027 года"
+          ],
+          "images": 1,
+          "words": 131,
+          "bottom": 498.6
+        },
+        {
+          "page": 21,
+          "heading": [
+            "21. Прибыль Роснефти за девять месяцев выросла на 70,8%"
+          ],
+          "images": 1,
+          "words": 125,
+          "bottom": 539.9
+        },
+        {
+          "page": 22,
+          "heading": [
+            "22. Росатом прогнозирует до 44 млн тонн перевозок по Севморпути"
+          ],
+          "images": 1,
+          "words": 125,
+          "bottom": 498.6
+        }
+      ]
+    },
+    "qa_speech_final": {
+      "pages": 9,
+      "page_checks": [
+        {
+          "page": 1,
+          "heading": [],
+          "images": 0,
+          "words": 158,
+          "bottom": 522.8
+        },
+        {
+          "page": 2,
+          "heading": [],
+          "images": 0,
+          "words": 167,
+          "bottom": 517.5
+        },
+        {
+          "page": 3,
+          "heading": [],
+          "images": 0,
+          "words": 242,
+          "bottom": 696.6
+        },
+        {
+          "page": 4,
+          "heading": [],
+          "images": 0,
+          "words": 245,
+          "bottom": 720.7
+        },
+        {
+          "page": 5,
+          "heading": [],
+          "images": 0,
+          "words": 239,
+          "bottom": 672.4
+        },
+        {
+          "page": 6,
+          "heading": [],
+          "images": 0,
+          "words": 247,
+          "bottom": 696.6
+        },
+        {
+          "page": 7,
+          "heading": [],
+          "images": 0,
+          "words": 160,
+          "bottom": 541.7
+        },
+        {
+          "page": 8,
+          "heading": [],
+          "images": 0,
+          "words": 244,
+          "bottom": 696.6
+        },
+        {
+          "page": 9,
+          "heading": [],
+          "images": 0,
+          "words": 91,
+          "bottom": 276.0
+        }
+      ]
+    }
+  },
+  "visual_review": "All 22 digest pages and 9 speech pages visually reviewed; no clipping or missing images.",
+  "limitations": [
+    "Some video players deny playback; video topics, dates and descriptions verified from publisher pages, APIs or catalogues. Archive and adjacent footage is labeled.",
+    "Complete Minjust registry export unavailable (HTTP 503); accessible official registry page and current targeted name checks used."
+  ],
+  "repository_storage": {
+    "digest_word": "Available in email and task result. Large binary upload through GitHub connector did not complete.",
+    "speech_word": "Stored in repository as well as email and task result.",
+    "digest_source": "Stored in repository with source and media references."
+  }
+}

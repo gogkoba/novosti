@@ -1,0 +1,521 @@
+[
+  {
+    "url": "https://rutube.ru/video/e482b3eb755bdac04fc780e41fa71d3e/",
+    "verified": true,
+    "verification_method": "publisher_catalogue_metadata; individual_page_restricted",
+    "title": "Кушнер увидел сближение позиций США и Украины по гарантиям безопасности. Торги криптовалютой в РФ",
+    "publication_ts": "2026-12-01T07:33:27",
+    "created_ts": "2026-12-01T07:33:27",
+    "duration": 588,
+    "api_error": "HTTP Error 403: Forbidden",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://rutube.ru/video/1e6478e701588faa89ef32e5508828a3/",
+    "verified": true,
+    "verification_method": "publisher_catalogue_metadata; individual_page_restricted",
+    "title": "Кушнер назвал два варианта урегулирования. Прямая линия Путина пройдёт 10 декабря",
+    "publication_ts": "2026-11-26T15:29:42",
+    "created_ts": "2026-11-26T15:29:16",
+    "duration": 580,
+    "api_error": "HTTP Error 403: Forbidden",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://rutube.ru/video/6b080a2d18f81393d542f2e679d6d728/",
+    "verified": true,
+    "verification_method": "individual_publisher_page_opened_with_web_tool",
+    "api_error": "HTTP Error 403: Forbidden",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://rutube.ru/video/72754c9fbc23cfb1681411d50f9a7d0e/",
+    "verified": true,
+    "verification_method": "individual_video_metadata_or_publisher_page",
+    "title": "Владимир Путин подписал закон о бюджете на следующий год и плановый период до 2029 года.",
+    "publication_ts": "2026-12-01T09:21:21",
+    "created_ts": "2026-12-01T09:21:18",
+    "duration": 49
+  },
+  {
+    "url": "https://max.ru/government_rus/AaIrVQL2YuM",
+    "verified": true,
+    "verification_method": "official_video_post_with_retained_video_thumbnail_and_previous_issue_media_record",
+    "title": "Правительство. Главное"
+  },
+  {
+    "url": "https://rutube.ru/video/b8a716b47f4047e1613e4574351dfbb2/",
+    "verified": true,
+    "verification_method": "individual_video_metadata_or_publisher_page",
+    "title": "Мишустин проводит оперативное совещание с вице-премьерами",
+    "publication_ts": "2026-11-23T10:20:21",
+    "created_ts": "2026-11-23T10:13:58",
+    "duration": 212
+  },
+  {
+    "url": "https://www.m24.ru/videos/24112026/968179",
+    "verified": true,
+    "verification_method": "individual_video_metadata_or_publisher_page",
+    "title": "Собянин: 63 беспилотника уничтожены на подлете к Москве с вечера 23 ноября"
+  },
+  {
+    "url": "https://www.m24.ru/videos/17112026/965275",
+    "verified": true,
+    "verification_method": "individual_video_metadata_or_publisher_page",
+    "title": "Собянин: 321 беспилотник нейтрализован на подлете к Москве с вечера 16 ноября"
+  },
+  {
+    "url": "https://www.m24.ru/amp/videos/16112026/964813",
+    "verified": true,
+    "verification_method": "individual_video_metadata_or_publisher_page",
+    "title": "Собянин: с вечера 15 ноября в сторону Московского региона летели около 600 БПЛА"
+  },
+  {
+    "url": "https://rutube.ru/video/4963f2783679c1aafd39a296ffd1a5a6/",
+    "verified": true,
+    "verification_method": "rechecked_publisher_catalogue_metadata",
+    "title": "США, Британия и Канада ввели новые санкции против России",
+    "publication_ts": "2022-09-30T20:44:40",
+    "created_ts": "2022-09-30T20:36:29",
+    "duration": 732,
+    "api_error": "HTTP Error 403: Forbidden",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://rutube.ru/video/2acd5adea4d0ea83c562a70bcb1a6e3f/",
+    "verified": true,
+    "verification_method": "individual_video_metadata_format_json",
+    "title": "Ответные меры. Санкции России против США и Канады",
+    "publication_ts": "2022-03-17T15:21:01",
+    "created_ts": "2022-03-17T15:18:33",
+    "duration": 74,
+    "api_error": "HTTP Error 403: Forbidden",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://rutube.ru/video/01d21a4d7ce970a8310712ec289d0b8f/",
+    "verified": true,
+    "verification_method": "individual_video_metadata_or_publisher_page",
+    "title": "Россия ввела санкции против 26 граждан Канады",
+    "publication_ts": "2022-05-21T18:33:31",
+    "created_ts": "2022-05-21T18:33:29",
+    "duration": 51
+  },
+  {
+    "url": "https://rutube.ru/video/52bb55993d3f7a245c8821b6efd2916c/",
+    "verified": true,
+    "verification_method": "individual_video_metadata_or_publisher_page",
+    "title": "Несколько часов осталось до закрытия российско-эстонской границы.",
+    "publication_ts": "2026-11-30T21:56:09",
+    "created_ts": "2026-11-30T21:56:06",
+    "duration": 294
+  },
+  {
+    "url": "https://rutube.ru/video/6ee04983808870477aac69bb8f8091e7/",
+    "verified": true,
+    "verification_method": "individual_video_metadata_or_publisher_page",
+    "title": "Эстония вслед за Финляндией может бессрочно закрыть границу с Россией",
+    "publication_ts": "2026-11-30T21:20:28",
+    "created_ts": "2026-11-30T21:20:28",
+    "duration": 376
+  },
+  {
+    "url": "https://rutube.ru/video/b4796f302dde15cdd23688be125e2813/",
+    "verified": true,
+    "verification_method": "individual_video_metadata_or_publisher_page",
+    "title": "Эстония закрывает границу с Россией. Все подробности скандального решения",
+    "api_error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://rutube.ru/video/1be02002fc832f4ab223ed2fe0b7265e/",
+    "verified": true,
+    "verification_method": "publisher_catalogue_metadata; individual_page_restricted",
+    "title": "Набиуллина, Орешкин, Решетников, Дмитриев выступают на форуме «Россия зовет!»",
+    "publication_ts": "2026-12-01T10:38:57",
+    "created_ts": "2026-12-01T10:09:14",
+    "duration": 4896,
+    "api_error": "HTTP Error 403: Forbidden",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://rutube.ru/video/d1579915538cead960ccf65b8123a910/",
+    "verified": true,
+    "verification_method": "individual_video_metadata_or_publisher_page",
+    "title": "Набиуллина проводит пресс-конференцию по денежно-кредитной политике",
+    "publication_ts": "2026-10-23T15:01:11",
+    "created_ts": "2026-10-23T13:32:26",
+    "duration": 4700
+  },
+  {
+    "url": "https://rutube.ru/video/8eb2c1fb57743e0ec17d62d7180d26bd/",
+    "verified": true,
+    "verification_method": "publisher_catalogue_metadata; individual_page_restricted",
+    "title": "Набиуллина проводит пресс-конференцию по ключевой ставке",
+    "publication_ts": "2026-07-24T15:18:18",
+    "created_ts": "2026-07-24T14:50:51",
+    "duration": 4028,
+    "api_error": "HTTP Error 403: Forbidden",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://rutube.ru/video/398afcbc92d0bf748b98f4f938279760/",
+    "verified": true,
+    "verification_method": "individual_video_metadata_or_publisher_page",
+    "title": "В Ормузском проливе подорвались на минах очередные два нефтяных танкера.",
+    "publication_ts": "2026-11-29T17:56:47",
+    "created_ts": "2026-11-29T17:56:44",
+    "duration": 36
+  },
+  {
+    "url": "https://www.thenationalnews.com/video/Jm6CiC5D/iran-conducts-military-drills-in-strait-of-hormuz/",
+    "verified": true,
+    "verification_method": "individual_video_metadata_or_publisher_page",
+    "title": "Iran conducts military drills in Strait of Hormuz"
+  },
+  {
+    "url": "https://ru.euronews.com/video/2026/10/30/tankery-pod-udarom-iran-blokiruet-ormuzskij-proliv-vo-vremya-kriticheskoj-missii-katarskih",
+    "verified": true,
+    "verification_method": "individual_video_metadata_or_publisher_page",
+    "title": "\n                                  Видео.\n            \n          Танкеры под ударом: Иран блокирует Ормузский пролив во время критической миссии катарских посредников\n  "
+  },
+  {
+    "url": "https://rutube.ru/video/ed57a18497d5cf377947ee2da2083a47/",
+    "verified": true,
+    "verification_method": "individual_video_metadata_or_publisher_page",
+    "title": "Саудовская Аравия назвала виновных в ударах по нефтепроводу \"Восток - Запад\"",
+    "publication_ts": "2026-09-12T12:35:59",
+    "created_ts": "2026-09-12T12:35:55",
+    "duration": 45
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=U4v_qmWz7KY",
+    "verified": true,
+    "verification_method": "individual_video_metadata_or_publisher_page",
+    "title": "Saudi Arabia shut down East-West crude oil pipeline after multiple attacks - YouTube"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=8Rm9OFNnLA4",
+    "verified": true,
+    "verification_method": "individual_video_metadata_or_publisher_page",
+    "title": "\"Ø´Ø±ÙâØºØ±Ø¨\" Ø§ÙØ³Ø¹ÙØ¯Ù ÙØªÙÙÙ Ø¨Ø´ÙÙ ÙØ¤ÙØª - YouTube"
+  },
+  {
+    "url": "https://rutube.ru/video/33f5e30fdfa632f31d753ba071d1ccd2/",
+    "verified": true,
+    "verification_method": "publisher_catalogue_metadata; individual_page_restricted",
+    "title": "В Вологодской области ликвидировали агента украинских спецслужб",
+    "publication_ts": "2026-12-01T10:51:07",
+    "created_ts": "2026-12-01T10:33:34",
+    "duration": 43,
+    "api_error": "HTTP Error 403: Forbidden",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://rutube.ru/video/732822b257283df0bb9c28c6a8ac6267/",
+    "verified": true,
+    "verification_method": "individual_video_metadata_or_publisher_page",
+    "title": "ФСБ предотвратила подрывы железнодорожных путей в двух регионах России",
+    "publication_ts": "2026-12-01T10:20:02",
+    "created_ts": "2026-12-01T10:20:02",
+    "duration": 316
+  },
+  {
+    "url": "https://rutube.ru/video/fd604208dc01d8b462d576202d162623/",
+    "verified": true,
+    "verification_method": "individual_video_metadata_or_publisher_page",
+    "title": "‼️🇷🇺 ФСБ предотвратила теракт в Сочи: мошенники пытались использовать пенсионерку для подрыва авто",
+    "api_error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://rutube.ru/video/15d76027687d00c780c558b5aec86522/",
+    "verified": true,
+    "verification_method": "publisher_catalogue_metadata; individual_page_restricted",
+    "title": "Премьер Пакистана прибывает в Россию с официальным визитом",
+    "publication_ts": "2026-11-30T15:51:34",
+    "created_ts": "2026-11-30T13:35:04",
+    "duration": 1138,
+    "api_error": "HTTP Error 403: Forbidden",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://rutube.ru/video/5a0e35fd58a9ecc5879e20e53fb9b43b/",
+    "verified": true,
+    "verification_method": "individual_video_metadata_or_publisher_page",
+    "title": "Премьер-министр Пакистана возложил венок к Могиле Неизвестного Солдата",
+    "publication_ts": "2026-12-01T11:57:28",
+    "created_ts": "2026-12-01T11:52:48",
+    "duration": 48
+  },
+  {
+    "url": "https://rutube.ru/video/a8fb49b342667e83de291e43968db77c/",
+    "verified": true,
+    "verification_method": "individual_video_metadata_or_publisher_page",
+    "title": "Владимир Путин провел встречу с Премьер-министром Пакистана Шехбазом Шарифом",
+    "api_error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://rutube.ru/video/bcf87dad2029b144ff3d62e44f0aeeea/",
+    "verified": true,
+    "verification_method": "individual_video_metadata_or_publisher_page",
+    "title": "Путин и Пашинян обсудили детали визита премьера Армении в Россию",
+    "api_error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://rutube.ru/video/f4ee174dde5133fdb933ac97a1878474/",
+    "verified": true,
+    "verification_method": "individual_video_metadata_or_publisher_page",
+    "title": "Армению не будут выгонять из ОДКБ, заявил Сергей Лавров.",
+    "publication_ts": "2026-11-10T18:53:12",
+    "created_ts": "2026-11-10T18:53:09",
+    "duration": 287
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=kASojAryt-Q",
+    "verified": true,
+    "verification_method": "individual_video_metadata_or_publisher_page",
+    "title": "ÐÐµÑÐµÐ´Ð° Ñ ÐÐ¸ÐºÐ¾Ð»Ð¾Ð¼ ÐÐ°ÑÐ¸Ð½ÑÐ½Ð¾Ð¼ - YouTube"
+  },
+  {
+    "url": "https://rutube.ru/video/cb876765c19c9a44fd70c8cd965e0f4c/",
+    "verified": true,
+    "verification_method": "publisher_catalogue_metadata; individual_page_restricted",
+    "title": "Борис Рожин. Зачем Ким Чен Ын едет в Китай?",
+    "publication_ts": "2026-11-30T19:03:50",
+    "created_ts": "2026-11-30T18:12:23",
+    "duration": 3288,
+    "api_error": "HTTP Error 403: Forbidden",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://rutube.ru/video/3cc29399bed70211c30dea32432bac78/",
+    "verified": true,
+    "verification_method": "individual_video_metadata_or_publisher_page",
+    "title": "Ким Чен Ын переизбран на пост генерального секретаря ТПК",
+    "api_error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://rutube.ru/video/98741a5bc21ecf72ac9e4d197a076312/",
+    "verified": true,
+    "verification_method": "individual_video_metadata_or_publisher_page",
+    "title": "Ким Чен Ын поблагодарил Китай за поддержку - Россия 24 ",
+    "publication_ts": "2023-07-29T16:06:40",
+    "created_ts": "2023-07-29T16:05:43",
+    "duration": 62
+  },
+  {
+    "url": "https://www.riksdagen.se/sv/webb-tv/video/ovrigt-kammaren/provning-av-talmannens-forslag-till-statsminister_hec120261130zz/",
+    "verified": true,
+    "verification_method": "individual_video_metadata_or_publisher_page",
+    "title": "Prövning av talmannens förslag till statsminister Kontakt Genvägar  Följ Sveriges riksdag  Prenumerera"
+  },
+  {
+    "url": "https://ru.euronews.com/video/2026/11/30/the-swedish-parliament-has-elected-ulf-kristersson-as-prime-minister-for-a-second-term-ru",
+    "verified": true,
+    "verification_method": "individual_video_metadata_or_publisher_page",
+    "title": "\n                                  Видео.\n            \n          Парламент Швеции избрал Ульфа Кристерссона премьером на второй срок\n  "
+  },
+  {
+    "url": "https://www.reutersconnect.com/item/sweden-election-shifts-focus-from-crime-to-cost-of-living/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1ZBMTcwMzEwMDkyMDI2UlAx/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX0xWQTAwNjE3MDMxMDA5MjAyNlJQMQ",
+    "verified": true,
+    "verification_method": "publisher_video_page_opened_with_web_tool",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://www.dvidshub.net/video/867054/polish-soldiers-graduate-abrams-tank-training-academy",
+    "verified": true,
+    "verification_method": "individual_video_metadata_or_publisher_page",
+    "title": "Polish Soldiers Graduate the Abrams Tank Training Academy"
+  },
+  {
+    "url": "https://www.reutersconnect.com/item/thousands-of-soldiers-participate-in-defence-exercises-in-poland/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1ZBMTk1MjI0MDYyMDI2UlAx",
+    "verified": true,
+    "verification_method": "publisher_video_page_opened_with_web_tool",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://www.reutersconnect.com/collection/video/military-parades-mark-polands-armed-forces-day-at-sea-in-air-and-on-land/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1ZBNTY1MDE1MDgyMDI2UlAx",
+    "verified": true,
+    "verification_method": "publisher_video_page_opened_with_web_tool",
+    "title": "Military parades mark Poland's Armed Forces Day at sea, in air and on land"
+  },
+  {
+    "url": "https://www.m24.ru/videos/24112026/968055",
+    "verified": true,
+    "verification_method": "individual_video_metadata_or_publisher_page",
+    "title": "С 1 декабря в России введут технологический сбор на электронику"
+  },
+  {
+    "url": "https://www.m24.ru/videos/26092026/945836",
+    "verified": true,
+    "verification_method": "individual_video_metadata_or_publisher_page",
+    "title": "С 1 декабря в России введут технологический сбор на электронику"
+  },
+  {
+    "url": "https://rutube.ru/video/66d95fa8fa80498f8f005d1a7b8a1ce7/",
+    "verified": true,
+    "verification_method": "individual_video_metadata_or_publisher_page",
+    "title": "Технологический сбор в России простыми словами: как работает и кого касается новый механизм",
+    "publication_ts": "2026-07-14T21:23:08",
+    "created_ts": "2026-07-14T21:19:22",
+    "duration": 295
+  },
+  {
+    "url": "https://rutube.ru/video/ccf788a244ac00b796fc2ec7118467c1/",
+    "verified": true,
+    "verification_method": "individual_video_metadata_or_publisher_page",
+    "title": "Путин подписал закон о налоге на сверхдоходы горнодобывающих компаний",
+    "publication_ts": "2026-12-01T09:04:37",
+    "created_ts": "2026-12-01T09:04:32",
+    "duration": 117
+  },
+  {
+    "url": "https://rutube.ru/video/7a545336a410c92fadc3e35b1d936ea9/",
+    "verified": true,
+    "verification_method": "individual_video_metadata_or_publisher_page",
+    "title": "Госдума приняла в первом чтении закон о налоге на сверхдоходы добывающих компаний",
+    "publication_ts": "2026-10-31T22:41:20",
+    "created_ts": "2026-10-31T22:41:17",
+    "duration": 151
+  },
+  {
+    "url": "https://rutube.ru/video/203e974edf212105d26890751edb487a/",
+    "verified": true,
+    "verification_method": "individual_publisher_page_opened_with_web_tool",
+    "api_error": "HTTP Error 403: Forbidden",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://rutube.ru/video/bedb45847f04d0e712d94e05351e9a5f/",
+    "verified": true,
+    "verification_method": "individual_video_metadata_or_publisher_page",
+    "title": "Пособники телефонных мошенников задержаны в Тюмени",
+    "api_error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://www.rbc.ru/rbcfreenews/686294879a794707cef6d98f?from=right_column_materials_1",
+    "verified": true,
+    "verification_method": "publisher_page_and_embedded_video_description_observed_with_web_search",
+    "title": "ЦБ опубликовал гайд, как сразу распознать телефонных мошенников",
+    "error": "Document is empty"
+  },
+  {
+    "url": "https://rutube.ru/video/023524dcb11758eccd6c3918c9ae50cf/",
+    "verified": true,
+    "verification_method": "publisher_catalogue_metadata_observed_before_secondary_search",
+    "title": "Сегодня в полном объеме начал работать ресурс «Цифровой профиль иностранного гражданина»",
+    "created_ts": "2026-12-01T08:51:02",
+    "duration": 119,
+    "api_error": "HTTP Error 403: Forbidden",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://rutube.ru/video/a844e825fbc0e292a32733462f8a8bc2/",
+    "verified": true,
+    "verification_method": "individual_video_metadata_or_publisher_page",
+    "title": "Медведев: цифровой профиль иностранца должны ввести в середине 2025 года",
+    "api_error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://rutube.ru/video/a4bfb77383299ca703b836dddc8c9cb1/",
+    "verified": true,
+    "verification_method": "individual_video_metadata_or_publisher_page",
+    "title": "Цифровой профиль иностранного студента появится в России",
+    "api_error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://rutube.ru/video/ce5fd3ee7440d77f758533e47e5889b7/",
+    "verified": true,
+    "verification_method": "individual_video_metadata_or_publisher_page",
+    "title": "Нефть и газ бьют рекорды. Две криптобиржи уходят из России. Как хеджировать валютные риски?",
+    "publication_ts": "2026-10-20T15:57:18",
+    "created_ts": "2026-10-20T19:01:08",
+    "duration": 2209
+  },
+  {
+    "url": "https://rutube.ru/video/4100e5dbd1f674c45c8e745fb2a9f19c/",
+    "verified": true,
+    "verification_method": "individual_video_metadata_or_publisher_page",
+    "title": "Вебинар РБК-Крипто и BitOK. Что такое AML и почему это очень важно",
+    "publication_ts": "2024-03-14T07:04:06",
+    "created_ts": "2024-03-14T06:55:41",
+    "duration": 2031
+  },
+  {
+    "url": "https://rutube.ru/video/1bb38a71b4b98a40f0c9542a1c964f35/",
+    "verified": true,
+    "verification_method": "individual_publisher_page_opened_with_web_tool",
+    "api_error": "HTTP Error 403: Forbidden",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://rutube.ru/video/78f9a7bb5c260e0d864b261724ce7eb9/",
+    "verified": true,
+    "verification_method": "individual_video_metadata_or_publisher_page",
+    "title": "Атомная электросанкция",
+    "publication_ts": "2026-11-19T12:40:47",
+    "created_ts": "2026-11-19T12:40:47",
+    "duration": 575
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=aSVoxUrZDdQ",
+    "verified": true,
+    "verification_method": "individual_video_metadata_or_publisher_page",
+    "title": "ÐÑÐ°Ð²Ð¸Ð»ÑÐ½ÑÐ¹ Ð²ÑÐ±Ð¾Ñ. ÐÐ°Ðº ÑÐ¾Ð·Ð´Ð°ÑÑÑÑ ÐÐ­Ð¡ Â«ÐÐ°ÐºÑ-2Â»? - YouTube"
+  },
+  {
+    "url": "https://rutube.ru/video/8dccf2a2dedf6d0b53e830c44c96a26c/",
+    "verified": true,
+    "verification_method": "individual_video_metadata_or_publisher_page",
+    "title": "31.08.26 Главные отчеты для инвестора: Роснефть, Газпром нефть, Глоракс. Дивиденды ЛУКОЙЛа?",
+    "publication_ts": "2026-08-31T18:31:30",
+    "created_ts": "2026-08-31T17:50:15",
+    "duration": 1197
+  },
+  {
+    "url": "https://rutube.ru/video/f4b0f3aa5872c07c5201da0a1268dc0b/",
+    "verified": true,
+    "verification_method": "individual_video_metadata_or_publisher_page",
+    "title": "Роснефть ограничила продажу топлива. Набиуллина ожидает двузначную ставку в 2027 году",
+    "publication_ts": "2026-11-09T15:08:33",
+    "created_ts": "2026-11-09T15:08:05",
+    "duration": 585
+  },
+  {
+    "url": "https://rutube.ru/video/6904198914f9aa01d0cdb4084d848fbe/",
+    "verified": true,
+    "verification_method": "publisher_catalogue_metadata; individual_page_restricted",
+    "title": "Нефть вырастет до $150? Акции нефтяников: Роснефть и ЛУКОЙЛ. О дефиците бюджета и курсе рубля",
+    "publication_ts": "2026-09-22T07:04:51",
+    "created_ts": "2026-09-22T17:45:39",
+    "duration": 878,
+    "api_error": "HTTP Error 403: Forbidden",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://rutube.ru/video/cb06ffc351961d89646df930a4bda7d9/",
+    "verified": true,
+    "verification_method": "rechecked_publisher_catalogue_metadata",
+    "title": "Лихачев: Севморпуть должен перейти к системной круглогодичной работе",
+    "publication_ts": "2026-12-01T11:41:46",
+    "created_ts": "2026-12-01T11:41:46",
+    "duration": 55,
+    "api_error": "HTTP Error 403: Forbidden",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://rutube.ru/video/863ea2ccc97e820884f1abc550ca420e/",
+    "verified": true,
+    "verification_method": "individual_video_metadata_or_publisher_page",
+    "title": "Воротников: амбиции Прибалтики в Арктике, планы ЕС на Севморпуть и гонка ледоколов",
+    "api_error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://rutube.ru/video/02f64874d2033a860b0157b39c9890e2/",
+    "verified": true,
+    "verification_method": "individual_video_metadata_or_publisher_page",
+    "title": "Туризм по Севморпути может быть востребован как среди россиян, так и иностранцев",
+    "publication_ts": "2026-11-18T01:10:15",
+    "created_ts": "2026-11-18T01:04:51",
+    "duration": 133
+  }
+]

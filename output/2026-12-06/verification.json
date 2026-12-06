@@ -1,0 +1,308 @@
+{
+  "news": 35,
+  "photos": 35,
+  "video_links": 105,
+  "stories_with_three_videos": 35,
+  "speech_words": 2376,
+  "announcement_words": 38,
+  "missing_photos": [],
+  "missing_videos": {},
+  "Новости_2026-12-06.docx": {
+    "bytes": 3196014,
+    "sha256": "518babf8dddefa9eb167c17a8ca0c033dadd5aac6c45a0fdd2f412e1bb0033ba"
+  },
+  "Речь_2026-12-06.docx": {
+    "bytes": 46500,
+    "sha256": "e47b04e3598ffa2f7b233188c3108b506a31630c30174646f98378c7aeb788b4"
+  },
+  "Новости_render": [
+    {
+      "page": 1,
+      "pictures": 1,
+      "bottom": 557.7,
+      "words": 136
+    },
+    {
+      "page": 2,
+      "pictures": 1,
+      "bottom": 578.8,
+      "words": 135
+    },
+    {
+      "page": 3,
+      "pictures": 1,
+      "bottom": 498.2,
+      "words": 141
+    },
+    {
+      "page": 4,
+      "pictures": 1,
+      "bottom": 499.4,
+      "words": 121
+    },
+    {
+      "page": 5,
+      "pictures": 1,
+      "bottom": 498.4,
+      "words": 135
+    },
+    {
+      "page": 6,
+      "pictures": 1,
+      "bottom": 539.4,
+      "words": 122
+    },
+    {
+      "page": 7,
+      "pictures": 1,
+      "bottom": 520.9,
+      "words": 120
+    },
+    {
+      "page": 8,
+      "pictures": 1,
+      "bottom": 466.5,
+      "words": 123
+    },
+    {
+      "page": 9,
+      "pictures": 1,
+      "bottom": 498.1,
+      "words": 125
+    },
+    {
+      "page": 10,
+      "pictures": 1,
+      "bottom": 530.6,
+      "words": 130
+    },
+    {
+      "page": 11,
+      "pictures": 1,
+      "bottom": 451.7,
+      "words": 115
+    },
+    {
+      "page": 12,
+      "pictures": 1,
+      "bottom": 541.9,
+      "words": 139
+    },
+    {
+      "page": 13,
+      "pictures": 1,
+      "bottom": 518.7,
+      "words": 139
+    },
+    {
+      "page": 14,
+      "pictures": 1,
+      "bottom": 521.8,
+      "words": 136
+    },
+    {
+      "page": 15,
+      "pictures": 1,
+      "bottom": 539.3,
+      "words": 115
+    },
+    {
+      "page": 16,
+      "pictures": 1,
+      "bottom": 514.8,
+      "words": 140
+    },
+    {
+      "page": 17,
+      "pictures": 1,
+      "bottom": 522.0,
+      "words": 131
+    },
+    {
+      "page": 18,
+      "pictures": 1,
+      "bottom": 482.4,
+      "words": 119
+    },
+    {
+      "page": 19,
+      "pictures": 1,
+      "bottom": 494.2,
+      "words": 132
+    },
+    {
+      "page": 20,
+      "pictures": 1,
+      "bottom": 539.2,
+      "words": 121
+    },
+    {
+      "page": 21,
+      "pictures": 1,
+      "bottom": 519.4,
+      "words": 108
+    },
+    {
+      "page": 22,
+      "pictures": 1,
+      "bottom": 498.2,
+      "words": 124
+    },
+    {
+      "page": 23,
+      "pictures": 1,
+      "bottom": 559.5,
+      "words": 128
+    },
+    {
+      "page": 24,
+      "pictures": 1,
+      "bottom": 535.5,
+      "words": 122
+    },
+    {
+      "page": 25,
+      "pictures": 1,
+      "bottom": 483.1,
+      "words": 116
+    },
+    {
+      "page": 26,
+      "pictures": 1,
+      "bottom": 519.5,
+      "words": 148
+    },
+    {
+      "page": 27,
+      "pictures": 1,
+      "bottom": 538.3,
+      "words": 122
+    },
+    {
+      "page": 28,
+      "pictures": 1,
+      "bottom": 514.0,
+      "words": 130
+    },
+    {
+      "page": 29,
+      "pictures": 1,
+      "bottom": 498.2,
+      "words": 124
+    },
+    {
+      "page": 30,
+      "pictures": 1,
+      "bottom": 498.2,
+      "words": 138
+    },
+    {
+      "page": 31,
+      "pictures": 1,
+      "bottom": 527.2,
+      "words": 125
+    },
+    {
+      "page": 32,
+      "pictures": 1,
+      "bottom": 539.2,
+      "words": 123
+    },
+    {
+      "page": 33,
+      "pictures": 1,
+      "bottom": 558.3,
+      "words": 124
+    },
+    {
+      "page": 34,
+      "pictures": 1,
+      "bottom": 490.5,
+      "words": 130
+    },
+    {
+      "page": 35,
+      "pictures": 1,
+      "bottom": 498.2,
+      "words": 123
+    }
+  ],
+  "Речь_render": [
+    {
+      "page": 1,
+      "pictures": 0,
+      "bottom": 571.1,
+      "words": 183
+    },
+    {
+      "page": 2,
+      "pictures": 0,
+      "bottom": 648.3,
+      "words": 209
+    },
+    {
+      "page": 3,
+      "pictures": 0,
+      "bottom": 551.7,
+      "words": 184
+    },
+    {
+      "page": 4,
+      "pictures": 0,
+      "bottom": 600.0,
+      "words": 196
+    },
+    {
+      "page": 5,
+      "pictures": 0,
+      "bottom": 648.3,
+      "words": 220
+    },
+    {
+      "page": 6,
+      "pictures": 0,
+      "bottom": 600.0,
+      "words": 193
+    },
+    {
+      "page": 7,
+      "pictures": 0,
+      "bottom": 600.0,
+      "words": 210
+    },
+    {
+      "page": 8,
+      "pictures": 0,
+      "bottom": 600.0,
+      "words": 189
+    },
+    {
+      "page": 9,
+      "pictures": 0,
+      "bottom": 624.1,
+      "words": 201
+    },
+    {
+      "page": 10,
+      "pictures": 0,
+      "bottom": 624.1,
+      "words": 208
+    },
+    {
+      "page": 11,
+      "pictures": 0,
+      "bottom": 648.3,
+      "words": 205
+    },
+    {
+      "page": 12,
+      "pictures": 0,
+      "bottom": 634.1,
+      "words": 220
+    }
+  ],
+  "verified_three_video_hyperlinks_per_story": true,
+  "video_verification": "105 dated links. 103 distinct videos, same Pentagon speech used for three distinct topics. Publisher metadata and media embeds checked. Full playback not independently verified.",
+  "photo_verification": "35 rendered and verified images. No duplicates within issue or matches against 173 available archive images from 21 dated folders.",
+  "legal_verification": "Official registry pages, latest additions and targeted checks consulted. The full Ministry of Justice foreign agent export returned HTTP 503."
+}

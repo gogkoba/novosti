@@ -1,0 +1,1244 @@
+[
+  {
+    "key": "tankers",
+    "title": "Иран заявил о взрывах на пяти танкерах в Ормузском проливе",
+    "sources": [
+      "https://www.interfax.ru/world/1133611",
+      "https://apnews.com/article/9e75a295d3fb01036a73ab0c8fd96e6c",
+      "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says"
+    ],
+    "photo": {
+      "url": "https://www.interfax.ru/ftproot/textphotos/2026/12/06/kk1200.jpg",
+      "source": "https://www.interfax.ru/world/1133611",
+      "description": "608",
+      "size": [
+        1200,
+        675
+      ],
+      "caption": "Судно и патрульный катер. Тематическое фото из материала «Интерфакса»."
+    },
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=OKLO7shL7GE",
+        "label": "Сообщение о заявлении Ирана о пяти танкерах, 05.12.2026",
+        "date": "2026-12-05"
+      },
+      {
+        "url": "https://tv.rediff.com/news/persian-gulf-tense-as-explosions-fires-rock-five-oil-tankers-in-hormuz/416870",
+        "label": "Обзор сообщения Ирана о пожарах, Rediff, 06.12.2026",
+        "date": "2026-12-06"
+      },
+      {
+        "url": "https://rutube.ru/video/e03a0e5193f02b0ac08ecc5ec4ef80e5/",
+        "label": "Архив: танкеры у Ормузского пролива, Первый канал, 09.04.2026",
+        "date": "2026-04-09"
+      }
+    ]
+  },
+  {
+    "key": "houthi",
+    "title": "Саудовская Аравия и хуситы сообщили об обмене ударами",
+    "sources": [
+      "https://abcnews.com/International/wireStory/saudi-arabia-accuses-houthis-port-attack-mideast-news-138686983",
+      "https://theprint.in/world/saudi-led-coalition-launches-response-as-houthis-threaten-riyadh-sites/3118779/",
+      "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition"
+    ],
+    "photo": {
+      "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b13fcf1c4ad-1796472049.jpg?resize=1920%2C1440",
+      "source": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition",
+      "description": "extra",
+      "size": [
+        1920,
+        1440
+      ],
+      "caption": "Сторонники хуситов в Сане 30 ноября. Архивное фото AFP, «Аль-Джазира»."
+    },
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=Vm1wNi2eXeM",
+        "label": "Сообщение о повреждениях в порту Фарасан, 05.12.2026",
+        "date": "2026-12-05"
+      },
+      {
+        "url": "https://rutube.ru/video/70a487c29f0651995b28d640dc1f72de/",
+        "label": "Архив: прежние удары по Саудовской Аравии, Первый канал, 06.10.2026",
+        "date": "2026-10-06"
+      },
+      {
+        "url": "https://rutube.ru/video/9ee44f44bd6f5aae25d23dd476e6ff8e/",
+        "label": "Архив: удары по порту и подстанции в Саудовской Аравии, Первый канал, 22.11.2026",
+        "date": "2026-11-22"
+      }
+    ]
+  },
+  {
+    "key": "stations",
+    "title": "Минобороны России сообщило об ударах по подстанциям на Украине",
+    "sources": [
+      "https://www.1tv.ru/news/2026-12-06/560817",
+      "https://suspilne.media/chernihiv/1461782-vnaslidok-ataki-rf-na-obekt-elektropostacanna-znestrumleno-blizko-89-tisac-abonentiv-u-nizinskomu-rajoni/",
+      "https://www.interfax.ru/russia/1133644",
+      "https://tass.ru/armiya-i-opk/28388659",
+      "https://www.kommersant.ru/doc/9164574",
+      "https://ria.ru/20261206/elektropodstantsii-2136471494.html"
+    ],
+    "photo": {
+      "url": "https://static.1tv.ru/uploads/video/material/splash/2026/12/06/1122869/_original/1122869_f6b805502c.jpg",
+      "source": "https://www.1tv.ru/news/2026-12-06/560817",
+      "size": [
+        1920,
+        1080
+      ],
+      "caption": "Кадр из общего сюжета Первого канала об ударах, 6 декабря. Место съёмки этого кадра не уточнено."
+    },
+    "videos": [
+      {
+        "url": "https://www.1tv.ru/news/2026-12-06/560817",
+        "label": "Сюжет о сводке, Первый канал, 06.12.2026",
+        "date": "2026-12-06"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=ZrdoeJ4l10c",
+        "label": "Архив: перебои электроснабжения Кривого Рога, Первый городской канал, 18.02.2026",
+        "date": "2026-02-18"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=ftSlsQ4r4as",
+        "label": "Архив: как Чернигов и Нежин переживали отключения, 24.01.2026",
+        "date": "2026-01-24"
+      }
+    ]
+  },
+  {
+    "key": "mobil",
+    "title": "Киев намерен пересмотреть предприятиям право бронировать работников от мобилизации",
+    "sources": [
+      "https://www.1tv.ru/news/2026-12-06/560804",
+      "https://tass.ru/obschestvo/28388891",
+      "https://tass.ru/obschestvo/28388923",
+      "https://mobilizatsiya.novyny.live/ru/koretskii-anonsiroval-massovoe-sniatie-broni-ot-armii-358066.html"
+    ],
+    "photo": {
+      "url": "https://static.1tv.ru/uploads/video/material/splash/2026/12/06/1122868/middle/1122868_middle_30be8db422.jpg",
+      "source": "https://www.1tv.ru/news/2026-12-06/560804",
+      "description": "712",
+      "size": [
+        640,
+        360
+      ],
+      "caption": "Кадр из репортажа Первого канала о пересмотре отсрочек, 6 декабря."
+    },
+    "videos": [
+      {
+        "url": "https://rutube.ru/video/fddcfd6c73b7c99dcf27651df279a5be/",
+        "label": "Сюжет о пересмотре отсрочек, Первый канал, 06.12.2026",
+        "date": "2026-12-06"
+      },
+      {
+        "url": "https://rutube.ru/video/f529f41bab139692488a9116e132d7cb/",
+        "label": "Смежное: розыск игроков сборной через ТЦК, РЕН ТВ. Новости, 05.12.2026",
+        "date": "2026-12-05"
+      },
+      {
+        "url": "https://rutube.ru/video/cc720aafc807b86b6da952d6310f381f/",
+        "label": "Архив: репортаж о мобилизации на Украине, ЛенТВ24, 23.09.2025",
+        "date": "2025-09-23"
+      }
+    ]
+  },
+  {
+    "key": "chernihiv",
+    "title": "Минобороны сообщило об ударах по двум объектам в Черниговской области",
+    "sources": [
+      "https://suspilne.media/amp/chernihiv/1461655-vlucanna-v-obekt-logisticnoi-infrastrukturi-vijska-rf-atakuvali-cernigiv/",
+      "https://www.interfax.ru/russia/1133645",
+      "https://tass.ru/armiya-i-opk/28388661",
+      "https://www.rbc.ru/rbcfreenews/6b150665102b24e114f09f50"
+    ],
+    "photo": {
+      "url": "https://cdn4.suspilne.media/images/resize/680x1.78/c6519d488257d463.jpg",
+      "source": "https://suspilne.media/amp/chernihiv/1461655-vlucanna-v-obekt-logisticnoi-infrastrukturi-vijska-rf-atakuvali-cernigiv/",
+      "size": [
+        680,
+        383
+      ],
+      "caption": "Спасатели тушат пожар в Чернигове днём 5 декабря. Фото областной службы по чрезвычайным ситуациям."
+    },
+    "videos": [
+      {
+        "url": "https://t.me/suspilnechernihiv/73286",
+        "label": "Смежное: кадры дневного пожара в Чернигове, Суспільне, 05.12.2026",
+        "date": "2026-12-05"
+      },
+      {
+        "url": "https://chernigovnews.ru/other/2026/12/05/27991.html",
+        "label": "Смежное: опубликованные кадры здания после дневного пожара, 05.12.2026",
+        "date": "2026-12-05"
+      },
+      {
+        "url": "https://news.sky.com/video/rescue-teams-search-rubble-after-russia-strikes-chernihiv-region-13596118",
+        "label": "Архив: работа спасателей в Прилуках после другого удара, Sky News, 07.10.2026",
+        "date": "2026-10-07"
+      }
+    ]
+  },
+  {
+    "key": "kyiv",
+    "title": "В части Киева останавливали трамваи и троллейбусы",
+    "sources": [
+      "https://tass.ru/proisshestviya/28388623",
+      "https://tass.ru/proisshestviya/28388663",
+      "https://www.rosbalt.ru/news/2026-12-06/v-kieve-iz-za-otsutstviya-napryazheniya-vstali-trolleybusy-i-tramvai-5750679"
+    ],
+    "photo": {
+      "url": "https://img.gazeta.press/files3/43/23700043/2026-10-09T164041Z_892268735_RC2SZNAFUBM5_RTRMADP_3_UKRAINE-CRISIS-BLACKOUT-KYIV-pic_32ratio_900x600-900x600-19722.jpg",
+      "source": "https://www.gazeta.press/social/news/2026/12/06/29904247.shtml",
+      "size": [
+        900,
+        600
+      ],
+      "caption": "Киев во время прежнего отключения света. Архивное фото Reuters, 9 октября 2026 года."
+    },
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=_MG6ItzGqZY",
+        "label": "Архив: остановка электротранспорта в Киеве, 02.12.2026",
+        "date": "2026-12-02"
+      },
+      {
+        "url": "https://rutube.ru/video/1fc1e75a8536456a4bf9771f9803923c/",
+        "label": "Архив: отключения света в Киеве, телеканал «Звезда», 19.10.2026",
+        "date": "2026-10-19"
+      },
+      {
+        "url": "https://rutube.ru/video/448529aa580f968a533d64398ac3bfd8/",
+        "label": "Архив: репортаж о прежних отключениях света в Киеве, Первый Новостной, 12.01.2026",
+        "date": "2026-01-12"
+      }
+    ]
+  },
+  {
+    "key": "zaporizhzhia",
+    "title": "В Запорожье оценили повреждения жилых домов после удара",
+    "sources": [
+      "https://zp.gov.ua/news/398058-komunalniki-zakrivaiut-vikna",
+      "https://mig.com.ua/ru/hschs-5-dekabrya-v-zaporozhe-voznyklo-try-pozhara/",
+      "https://www.pravda.com.ua/rus/news/2026/12/05/8066247/",
+      "https://akzent.zp.ua/ru/chislo-ranenyh-vozroslo-do-23-posledstviya-vechernej-ataki-s-primeneniem-kab-na-zaporozhe-foto-video/"
+    ],
+    "photo": {
+      "url": "https://mig.com.ua/wp-content/uploads/2026/12/zaporizhzhia-naslidky-ataky-5-hrudnia.jpg",
+      "source": "https://mig.com.ua/ru/hschs-5-dekabrya-v-zaporozhe-voznyklo-try-pozhara/",
+      "description": "extra",
+      "size": [
+        800,
+        504
+      ],
+      "caption": "Повреждённый жилой дом в Запорожье. Фото областной администрации, опубликованное после ударов 5 декабря."
+    },
+    "videos": [
+      {
+        "url": "https://rutube.ru/video/65b6b275f90700557d6045f0cfcbfea2/",
+        "label": "Архив: репортаж о прежних повреждениях в Запорожье, Первый Новостной, 10.10.2025",
+        "date": "2025-10-10"
+      },
+      {
+        "url": "https://akzent.zp.ua/kilkist-poranenyh-zrosla-do-23-naslidky-vechirnoyi-ataky-kabamy-na-zaporizhzhya-foto-video/",
+        "label": "Кадры последствий в Запорожье, «Акцент», 06.12.2026",
+        "date": "2026-12-06"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=S0vEt9WSIuA",
+        "label": "Утренний сюжет о последствиях в Запорожье, 06.12.2026",
+        "date": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "key": "blacksea",
+    "title": "Минобороны сообщило о поражении сухогруза в Чёрном море",
+    "sources": [
+      "https://www.interfax.ru/russia/1133642",
+      "https://www.interfax.ru/russia/1133576",
+      "https://www.kommersant.ru/doc/9164451"
+    ],
+    "photo": {
+      "url": "https://pic.rtbcdn.ru/video/2026-10-10/d3/96/d396802086b9fe6b344967303e08728b.jpg",
+      "source": "https://rutube.ru/video/3caa5dd25e7cb96cf49d0fd20a10423b/",
+      "description": "Первый канал / В Черном море поражен сухогруз с оружием по пути в порт Одессы. / 2026-10-10",
+      "size": [
+        1280,
+        720
+      ],
+      "caption": "Архивный кадр из сюжета Первого канала о другом инциденте у Одессы, 10 октября 2026 года."
+    },
+    "videos": [
+      {
+        "url": "https://rutube.ru/video/3caa5dd25e7cb96cf49d0fd20a10423b/",
+        "label": "Архив: сообщение о другом сухогрузе у Одессы, Первый канал, 10.10.2026",
+        "date": "2026-10-10"
+      },
+      {
+        "url": "https://rutube.ru/video/c6c91f344c5d7fdf401977e1578a5f8d/",
+        "label": "Архив: сообщения об инцидентах с судами в портах, ТАСС, 05.09.2026",
+        "date": "2026-09-05"
+      },
+      {
+        "url": "https://rutube.ru/video/7e9d3e79b9b9ad236a9799e7332d09d5/",
+        "label": "Архив: гражданское судно выходит из одесского порта, РБК, 01.08.2022",
+        "date": "2022-08-01"
+      }
+    ]
+  },
+  {
+    "key": "poltava",
+    "title": "Минобороны сообщило об ударах по подстанциям в Полтаве и Прилуках",
+    "sources": [
+      "https://suspilne.media/chernihiv/1461782-vnaslidok-ataki-rf-na-obekt-elektropostacanna-znestrumleno-blizko-89-tisac-abonentiv-u-nizinskomu-rajoni/",
+      "https://www.interfax.ru/russia/1133577",
+      "https://www.kommersant.ru/doc/9164451"
+    ],
+    "photo": {
+      "url": "https://pic.rtbcdn.ru/video/2025-01-20/52/0d/520d21a6027b3b29aea5029c10fc0ccb.jpg",
+      "source": "https://rutube.ru/video/de80fb4a5c340b8741da8e24095c2f74/",
+      "description": "Animal Fun / Отправление со станции Полтава-Южная электропоезд Полтава-Кременчуг / 2025-01-20",
+      "size": [
+        640,
+        360
+      ],
+      "caption": "Архивный кадр со станции Полтава-Южная, 20 января 2025 года. Иллюстрация к месту события."
+    },
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=4s2X9bg2JnI",
+        "label": "Архив: отключение и работа коммунальных служб в Прилуках, ТК «Прилуки», 19.01.2026",
+        "date": "2026-01-19"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=7D1TIRMsZck",
+        "label": "Архив: репортаж об отключениях на Полтавщине, 23.01.2026",
+        "date": "2026-01-23"
+      },
+      {
+        "url": "https://rutube.ru/video/de80fb4a5c340b8741da8e24095c2f74/",
+        "label": "Архив: кадры железнодорожной станции Полтава-Южная, Animal Fun, 20.01.2025",
+        "date": "2025-01-20"
+      }
+    ]
+  },
+  {
+    "key": "boat",
+    "title": "Иран заявил о захвате американского безэкипажного катера",
+    "sources": [
+      "https://www.interfax.ru/world/1133615"
+    ],
+    "photo": {
+      "url": "https://storage.viory.video/thumbnails/a3050_05122026/d2ahrEMMNxbMcKsb/d2ahrEMMNxbMcKsb.jpg",
+      "source": "https://www.viory.video/en/videos/a3050_05122026/15-million-capture-irans-irgc-claims-seizure-of-us-unmanned-vessel-in-hormuz-deployed-to-rescue-downed-f-16-pilot",
+      "size": [
+        1920,
+        1080
+      ],
+      "caption": "Кадр из публикации Viory о заявлении Ирана. Принадлежность показанного катера не подтверждена независимо."
+    },
+    "videos": [
+      {
+        "url": "https://www.viory.video/en/videos/a3050_05122026/15-million-capture-irans-irgc-claims-seizure-of-us-unmanned-vessel-in-hormuz-deployed-to-rescue-downed-f-16-pilot",
+        "label": "Иранское заявление о захвате американского катера, Viory, 05.12.2026",
+        "date": "2026-12-05"
+      },
+      {
+        "url": "https://rutube.ru/video/66a8b43b01a8d79d0aab90649426f3f6/",
+        "label": "Архив: сюжет об иранских катерах в Ормузском проливе, ИЗВЕСТИЯ, 10.05.2026",
+        "date": "2026-05-10"
+      },
+      {
+        "url": "https://rutube.ru/video/328a83b74c2bc308e5b9e182e256b652/",
+        "label": "Архив: проход американского безэкипажного катера через пролив, СНЧ, 20.04.2023",
+        "date": "2023-04-20"
+      }
+    ]
+  },
+  {
+    "key": "f16",
+    "title": "Пентагон проверяет версию ошибки при крушении F-16 у Ормуза",
+    "sources": [
+      "https://www.kommersant.ru/doc/9164542",
+      "https://www.wsj.com/politics/national-security/u-s-investigating-whether-friendly-fire-brought-down-f-16-near-iran-f2223c94",
+      "https://apnews.com/article/9e75a295d3fb01036a73ab0c8fd96e6c"
+    ],
+    "photo": {
+      "url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2610/10039377/1000w_q95.jpg",
+      "source": "https://www.dvidshub.net/image/10039377/us-air-force-f-16-fighting-falcon-aircraft-launch-centcom-aor",
+      "size": [
+        999,
+        525
+      ],
+      "caption": "Американский F-16 в полёте. Архивное фото ВВС США, DVIDS. Снимок не относится к крушению."
+    },
+    "videos": [
+      {
+        "url": "https://rutube.ru/video/370f2c3bc781c051568399c01a428b37/",
+        "label": "Сообщение о крушении американского истребителя, Первый канал, 05.12.2026",
+        "date": "2026-12-05"
+      },
+      {
+        "url": "https://rutube.ru/video/7feb9e3032dad7b0838ac87099a9de2d/",
+        "label": "Выпуск с сообщением о крушении истребителя, РБК, 05.12.2026",
+        "date": "2026-12-05"
+      },
+      {
+        "url": "https://rutube.ru/video/7a1602a20d09db95349428db29014b4e/",
+        "label": "Сообщение о спасении пилота, Первый Новостной, 05.12.2026",
+        "date": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "key": "npp",
+    "title": "На Запорожской АЭС восстановили внешнее электроснабжение",
+    "sources": [
+      "https://strana-rosatom.ru/kontur-pervogo/2026/12/05/vneshnee-energosnabzhenie-zaporozhskoj/",
+      "https://www.interfax.ru/russia/1133643",
+      "https://www.kommersant.ru/doc/9164512",
+      "https://www.interfax.ru/world/1133604"
+    ],
+    "photo": {
+      "url": "https://pic.rtbcdn.ru/video/2025-09-24/2d/47/2d47cbd28cfcac31f005bcc9f5c3f14c.jpg",
+      "source": "https://rutube.ru/video/4110f74697e26a0e0b14ed14d54f55fe/",
+      "description": "Пятый канал НОВОСТИ / ЗАЭС перевели на резервное электроснабжение / 2025-09-24",
+      "size": [
+        1071,
+        603
+      ],
+      "caption": "Запорожская АЭС. Архивный кадр Пятого канала, 24 сентября 2025 года."
+    },
+    "videos": [
+      {
+        "url": "https://rutube.ru/video/03c52f6fca8ac7f27f5564d6ce93408d/",
+        "label": "Архив: переговоры о восстановлении питания ЗАЭС, «Первый Новостной», 27.11.2026",
+        "date": "2026-11-27"
+      },
+      {
+        "url": "https://rutube.ru/video/894ef8b0d23d0d870d799b75a0429b5e/",
+        "label": "Архив: другое восстановление питания станции, Первый Новостной, 05.07.2025",
+        "date": "2025-07-05"
+      },
+      {
+        "url": "https://rutube.ru/video/9fb00703c1973c32cdcba30eadf3d30c/",
+        "label": "Архив: Рафаэль Гросси о безопасности станции, Пятый канал НОВОСТИ, 04.09.2024",
+        "date": "2024-09-04"
+      }
+    ]
+  },
+  {
+    "key": "guard",
+    "title": "Иран оспорил слова Трампа об открытии Ормузского пролива",
+    "sources": [
+      "https://tass.ru/mezhdunarodnaya-panorama/28388627",
+      "https://news.rambler.ru/army/57545553-v-ksir-oprovergli-slova-trampa-ob-otkrytii-ormuzskogo-proliva/",
+      "https://apnews.com/article/9e75a295d3fb01036a73ab0c8fd96e6c"
+    ],
+    "photo": {
+      "url": "https://pic.rtbcdn.ru/video/2026-04-15/42/d1/42d1abe505c5532d3d95b319350b66af.jpg",
+      "source": "https://rutube.ru/video/4baf4b1e8fc5ed848b2e9407cfc011bd/",
+      "description": "Первый канал / Дональд Трамп открывает Ормузский пролив \"окончательно\" и \"навечно\". / 2026-04-15",
+      "size": [
+        1280,
+        720
+      ],
+      "caption": "Суда у побережья в районе Ормузского пролива. Архивный кадр Первого канала, 15 апреля 2026 года."
+    },
+    "videos": [
+      {
+        "url": "https://rutube.ru/video/4baf4b1e8fc5ed848b2e9407cfc011bd/",
+        "label": "Архив: заявление Трампа об открытии пролива, Первый канал, 15.04.2026",
+        "date": "2026-04-15"
+      },
+      {
+        "url": "https://rutube.ru/video/cc4dc649ea77417cc14833be22b68f73/",
+        "label": "Архив: обсуждение иранских ограничений судоходства, РБК, 08.09.2026",
+        "date": "2026-09-08"
+      },
+      {
+        "url": "https://rutube.ru/video/1d6a75c0815b93d94e915bd84fc2d4d7/",
+        "label": "Архив: репортаж о движении судов через пролив, РБК, 16.06.2026",
+        "date": "2026-06-16"
+      }
+    ]
+  },
+  {
+    "key": "tankerindia",
+    "title": "Индийский танкер загорелся после попадания у берегов ОАЭ",
+    "sources": [
+      "https://www.ukmto.org/recent-incidents",
+      "https://www.kommersant.ru/doc/9164388"
+    ],
+    "photo": {
+      "url": "https://pic.rtbcdn.ru/video/2026-08-18/79/ab/79ab49a9a7308d3f0e25d99f9c3b33c0.jpg",
+      "source": "https://rutube.ru/video/bf9b415335ca152f7a4d9a8d7ab867d7/",
+      "description": "Пятый канал НОВОСТИ / В Ормузском проливе образовалась очередь из ожидающих прохода танкеров / 2026-08-18",
+      "size": [
+        859,
+        483
+      ],
+      "caption": "Суда в Ормузском проливе. Архивный кадр Пятого канала, 18 августа 2026 года. На нём не идентифицирован «Деш Вират»."
+    },
+    "videos": [
+      {
+        "url": "https://rutube.ru/video/bf9b415335ca152f7a4d9a8d7ab867d7/",
+        "label": "Архив: очередь танкеров у Ормузского пролива, Пятый канал НОВОСТИ, 18.08.2026",
+        "date": "2026-08-18"
+      },
+      {
+        "url": "https://rutube.ru/video/9dbf44972372f58e4dc71dcdc53c5161/",
+        "label": "Архив: сообщение о другом танкере у берегов Индии, Первый Новостной, 08.07.2025",
+        "date": "2025-07-08"
+      },
+      {
+        "url": "https://rutube.ru/video/69587e73a71bf5dbca1d44a8ace475d1/",
+        "label": "Архив: репортаж о других атаках на танкеры, Пятый канал НОВОСТИ, 14.07.2026",
+        "date": "2026-07-14"
+      }
+    ]
+  },
+  {
+    "key": "lebanon",
+    "title": "Власти Ливана сообщили о пострадавших силовиках на протестах в Бейруте",
+    "sources": [
+      "https://apnews.com/article/2aa66fcd36df9df3ec3367e67a96e045",
+      "https://www.kommersant.ru/doc/9164536"
+    ],
+    "photo": {
+      "url": "https://dims.apnews.com/dims4/default/11338ff/2147483647/strip/true/crop/4404x2936+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Ff4%2Ff8%2F4a31b5cfad3f58f3dc76497ee15f%2F9f334d51eb6245228a8e6558fc7a42b9",
+      "source": "https://apnews.com/article/2aa66fcd36df9df3ec3367e67a96e045",
+      "size": [
+        1200,
+        800
+      ],
+      "caption": "Столкновения на протестах в Бейруте. Фото из репортажа Associated Press."
+    },
+    "videos": [
+      {
+        "url": "https://rutube.ru/video/c65d4ba2d19c259728ebbad736df5d4e/",
+        "label": "Сюжет о пострадавших силовиках в Бейруте, ТАСС, 06.12.2026",
+        "date": "2026-12-06"
+      },
+      {
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/hezbollah-supporters-block-roads-in-protest-over-disarmament",
+        "label": "Репортаж о перекрытиях улиц в Бейруте, «Аль-Джазира», 05.12.2026",
+        "date": "2026-12-05"
+      },
+      {
+        "url": "https://www.mtv.com.lb/en/news/1765298",
+        "label": "Кадры протестов в Бейруте, MTV Lebanon, 05.12.2026",
+        "date": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "key": "gaza",
+    "title": "Армия Израиля заявила об убийстве главы военного крыла ХАМАС",
+    "sources": [
+      "https://apnews.com/article/47441d4acef979e171e5b765d8ea0e25",
+      "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack",
+      "https://www.kommersant.ru/doc/9164605",
+      "https://ria.ru/20261206/khamas-2136483634.html",
+      "https://www.rbc.ru/rbcfreenews/6b151099102b24e114f09f60"
+    ],
+    "photo": {
+      "url": "https://pic.rtbcdn.ru/video/c0/71/c071e2b3c631033f85b71e948faecfdb.jpg",
+      "source": "https://rutube.ru/video/a8825ff8937e95319b111a94a92c0497/",
+      "description": "Первый канал / Крупномасштабная операция Израиля в секторе Газа и новые удары движения ХАМАС: хроника конфликта / 2023-10-10",
+      "size": [
+        1280,
+        720
+      ],
+      "caption": "Разрушения в секторе Газа. Архивный кадр Первого канала, 10 октября 2023 года. Другой эпизод."
+    },
+    "videos": [
+      {
+        "url": "https://rutube.ru/video/5e8e956739d1c133d3acd795f054fb4c/",
+        "label": "Архив: передислокация израильской армии в секторе Газа, ТАСС, 10.10.2025",
+        "date": "2025-10-10"
+      },
+      {
+        "url": "https://rutube.ru/video/7ee19be8ef9ffa840754d163a8b79d1b/",
+        "label": "Архив: сообщение об одном из прежних ударов по сектору Газа, Первый канал, 10.07.2024",
+        "date": "2024-07-10"
+      },
+      {
+        "url": "https://rutube.ru/video/1017683fd7fedb70ae64b87f1977c25f/",
+        "label": "Архив: заявление Израиля о другом руководителе ХАМАС, Первый канал, 29.06.2025",
+        "date": "2025-06-29"
+      }
+    ]
+  },
+  {
+    "key": "front",
+    "title": "Путин прокомментировал ситуацию на Запорожском направлении",
+    "sources": [
+      "https://www.gov.spb.ru/press/governor/323890/",
+      "https://www.kommersant.ru/doc/9164468",
+      "https://www.interfax.ru/russia/1133588",
+      "https://www.interfax.ru/russia/1133622"
+    ],
+    "photo": {
+      "url": "https://cdn.tvspb.ru/storage/wp-content/uploads/2026/12/asb4_4_26.12.05_19.20.00.00.mxf_.19_21_02_22.still001.jpg__0_0x0.jpg",
+      "source": "https://tvspb.ru/news/2026/12/5/vstrecha-vladimira-putina-s-uchastnikami-vi-kongressa-molodyh-uchenyh-proshla-v-peterburge",
+      "size": [
+        1920,
+        1080
+      ],
+      "caption": "Встреча Владимира Путина с молодыми учёными и победителями чемпионата «Профессионалы», 5 декабря. Телеканал «Санкт-Петербург»."
+    },
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=F9tvj6zBf-Y",
+        "label": "Высказывание Путина о Запорожском направлении, APT, 05.12.2026",
+        "date": "2026-12-05"
+      },
+      {
+        "url": "https://tvspb.ru/news/2026/12/5/vstrecha-vladimira-putina-s-uchastnikami-vi-kongressa-molodyh-uchenyh-proshla-v-peterburge",
+        "label": "Репортаж о встрече президента с учёными, телеканал «Санкт-Петербург», 05.12.2026",
+        "date": "2026-12-05"
+      },
+      {
+        "url": "https://www.1tv.ru/news/2026-12-06/560816",
+        "label": "Смежное: отдельный сюжет о заседании фонда «Талант и успех», Первый канал, 06.12.2026",
+        "date": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "key": "ammo",
+    "title": "Пентагон оценил потребность в боеприпасах в 45 миллиардов долларов",
+    "sources": [
+      "https://www.interfax.ru/world/1133651",
+      "https://www.reaganfoundation.org/cms/assets/1796065468-rndf-2026-agenda_11_30.pdf"
+    ],
+    "photo": {
+      "url": "https://pic.rtbcdn.ru/video/2026-06-18/7d/a7/7da77c2f18afc28ca4586a81e9dc10f8.jpg",
+      "source": "https://rutube.ru/video/8e16a02d9a51bfbf643e6ff8c51307bb/",
+      "description": "Пятый канал НОВОСТИ / Глава Пентагона Хегсет: США не намерены распылять ресурсы на страны ЕС / 2026-06-18",
+      "size": [
+        858,
+        483
+      ],
+      "caption": "Здание Пентагона. Архивный кадр Пятого канала, 18 июня 2026 года."
+    },
+    "videos": [
+      {
+        "url": "https://www.dvidshub.net/video/1031888/hegseth-speaks-reagan-national-defense-forum",
+        "label": "Смежное: выступление главы Пентагона на том же форуме, DVIDS, 05.12.2026",
+        "date": "2026-12-05"
+      },
+      {
+        "url": "https://rutube.ru/video/d739344a8938b4661a9d474409c0d143/",
+        "label": "Архив: репортаж об оборонном бюджете США, Первый канал, 18.06.2023",
+        "date": "2023-06-18"
+      },
+      {
+        "url": "https://rutube.ru/video/87b3b736ca899c8c19ecf2bcb6eb145d/",
+        "label": "Архив: брифинг главы Пентагона, ПОЛИТНАДЗОР, 10.11.2026",
+        "date": "2026-11-10"
+      }
+    ]
+  },
+  {
+    "key": "budget",
+    "title": "Хегсет предупредил о риске задержки военной помощи Киеву",
+    "sources": [
+      "https://www.kommersant.ru/doc/9164531",
+      "https://www.interfax.ru/world/1133651",
+      "https://www.dvidshub.net/video/1031888/hegseth-speaks-reagan-national-defense-forum"
+    ],
+    "photo": {
+      "url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/2612/1031888/DOD_112193161.0000660/1000w_q95.jpg",
+      "source": "https://www.dvidshub.net/video/1031888/hegseth-speaks-reagan-national-defense-forum",
+      "description": "extra",
+      "size": [
+        999,
+        562
+      ],
+      "caption": "Пит Хегсет на форуме имени Рейгана, 5 декабря. Кадр из записи DVIDS."
+    },
+    "videos": [
+      {
+        "url": "https://rutube.ru/video/4c294008f1405814fa7ee6807d214a2f/",
+        "label": "Заявление Хегсета о бюджете и возможностях США поддерживать Киев, ZR TV, 06.12.2026",
+        "date": "2026-12-06"
+      },
+      {
+        "url": "https://rutube.ru/video/a5d188927a812cc2386abac8d5e8d0b6/",
+        "label": "Архив: прежнее обсуждение объёма помощи Киеву, Пятый канал НОВОСТИ, 11.06.2025",
+        "date": "2025-06-11"
+      },
+      {
+        "url": "https://rutube.ru/video/8153202d3caf65aeb9dc6e2bd7f706b6/",
+        "label": "Архив: голосование Сената США по оборонному бюджету, Пятый канал НОВОСТИ, 10.10.2025",
+        "date": "2025-10-10"
+      }
+    ]
+  },
+  {
+    "key": "nato",
+    "title": "Хегсет заявил об ускорении перехода к новой модели НАТО",
+    "sources": [
+      "https://www.kommersant.ru/doc/9164537",
+      "https://www.dvidshub.net/video/1031888/hegseth-speaks-reagan-national-defense-forum"
+    ],
+    "photo": {
+      "url": "https://im2.kommersant.ru/Issues.photo2/NEWS/2026/12/06/KMO_162543_87593_1_t263_110316.jpg",
+      "source": "https://www.kommersant.ru/doc/9164537",
+      "description": "249",
+      "size": [
+        680,
+        453
+      ],
+      "caption": "Пит Хегсет на оборонном форуме. Фото из материала «Коммерсанта»."
+    },
+    "videos": [
+      {
+        "url": "https://rutube.ru/video/081475aadb5ca8a56d073878027dbf29/",
+        "label": "Обзор заявления Хегсета о новой модели НАТО, Первый Новостной, 06.12.2026",
+        "date": "2026-12-06"
+      },
+      {
+        "url": "https://www.dvidshub.net/video/1031888/hegseth-speaks-reagan-national-defense-forum",
+        "label": "Выступление Пита Хегсета, DVIDS, 05.12.2026",
+        "date": "2026-12-05"
+      },
+      {
+        "url": "https://rutube.ru/video/951725ffebaa2be66bd383f0e85f0247/",
+        "label": "Архив: высказывание Хегсета о НАТО и Украине, Милка М, 13.02.2025",
+        "date": "2025-02-13"
+      }
+    ]
+  },
+  {
+    "key": "ukintercept",
+    "title": "Британия предложила обсудить перехват ракет над Украиной",
+    "sources": [
+      "https://www.kommersant.ru/doc/9164370"
+    ],
+    "photo": {
+      "url": "https://im2.kommersant.ru/Issues.photo2/NEWS/2026/12/05/KMO_088198_76279_1_t263_123042.jpg",
+      "source": "https://www.kommersant.ru/doc/9164370",
+      "description": "307",
+      "size": [
+        680,
+        453
+      ],
+      "caption": "Уэс Стритинг. Тематическое фото из материала «Коммерсанта»."
+    },
+    "videos": [
+      {
+        "url": "https://rutube.ru/video/8ed95f99bae37b7716c41e8e552ee69f/",
+        "label": "Обзор британской реакции на инициативу Польши, МИРОВЫЕ СОБЫТИЯ | RUS, 05.12.2026",
+        "date": "2026-12-05"
+      },
+      {
+        "url": "https://rutube.ru/video/ecc188caf852c2963cbea40f3c3f60a8/",
+        "label": "Архив: позиция НАТО по прежнему предложению Польши, Пятый канал НОВОСТИ, 15.07.2024",
+        "date": "2024-07-15"
+      },
+      {
+        "url": "https://rutube.ru/video/f76db8680da4b282ce767c314819f7c6/",
+        "label": "Архив: репортаж о дискуссии о перехвате над Украиной, Пятый канал НОВОСТИ, 05.11.2024",
+        "date": "2024-11-05"
+      }
+    ]
+  },
+  {
+    "key": "sub",
+    "title": "Британия расширяет участие подрядчиков в работе своего флота",
+    "sources": [
+      "https://www.kommersant.ru/doc/9164533",
+      "https://www.gov.uk/government/news/90-million-investment-for-new-drones-and-sensors-to-protect-undersea-cables-and-hunt-russian-submarines"
+    ],
+    "photo": {
+      "url": "https://pic.rtbcdn.ru/video/ec/6a/ec6a8e1ad6d78941424adc00e9bc30d3.jpg",
+      "source": "https://rutube.ru/video/cb8b6eb6846a62b8810012ff2fcb357b/",
+      "description": "Авторадио / Британия и их союзники по НАТО заявили о  перехвате российской  подлодки / 2020-03-06",
+      "size": [
+        1280,
+        720
+      ],
+      "caption": "Подводная лодка. Архивный кадр из материала «Авторадио», 6 марта 2020 года."
+    },
+    "videos": [
+      {
+        "url": "https://rutube.ru/video/fc002b2ca325de6130778f97b4603c75/",
+        "label": "Сюжет о британском плане привлечения подрядчиков, Первый канал, 06.12.2026",
+        "date": "2026-12-06"
+      },
+      {
+        "url": "https://rutube.ru/video/7088f2e2997d40b16cf51fd7c6b6ad2b/",
+        "label": "Архив: российские подлодки на учениях, РИА Новости, 16.09.2024",
+        "date": "2024-09-16"
+      },
+      {
+        "url": "https://rutube.ru/video/4095257a544265f6a46779dc1a2e296b/",
+        "label": "Архив: репортаж о российской подлодке «Уфа», ТЕЛЕКАНАЛ ЗВЕЗДА, 15.11.2026",
+        "date": "2026-11-15"
+      }
+    ]
+  },
+  {
+    "key": "space",
+    "title": "США заявили об испытании Китаем космического средства перехвата",
+    "sources": [
+      "https://www.kommersant.ru/doc/9164602"
+    ],
+    "photo": {
+      "url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2601/9477946/1000w_q95.jpg",
+      "source": "https://www.dvidshub.net/image/9477946/honolulu-defense-forum-drives-multi-domain-dialogue-indo-pacific-region",
+      "size": [
+        999,
+        665
+      ],
+      "caption": "Оборонный форум в Гонолулу. Архивное фото DVIDS. Снимок не относится к заявленному испытанию."
+    },
+    "videos": [
+      {
+        "url": "https://rutube.ru/video/64c1b7732a08b23bcf6201e180fc5e4f/",
+        "label": "Архив: обзор противоспутниковых программ, РБК, 20.04.2022",
+        "date": "2022-04-20"
+      },
+      {
+        "url": "https://rutube.ru/video/3471a71eec43257608651e13c41a0c2a/",
+        "label": "Архив: дискуссия о военном использовании космоса, ГЕОСТРАТЕГ, 14.06.2025",
+        "date": "2025-06-14"
+      },
+      {
+        "url": "https://rutube.ru/video/8d0ad2687ddba840a19e178fa6d66787/",
+        "label": "Архив: обзор космических программ США, Китая и России, Стратег@я, 06.02.2025",
+        "date": "2025-02-06"
+      }
+    ]
+  },
+  {
+    "key": "japan",
+    "title": "США призвали Японию увеличить оборонные расходы",
+    "sources": [
+      "https://www.interfax.ru/world/1133628",
+      "https://www.dvidshub.net/video/1031888/hegseth-speaks-reagan-national-defense-forum"
+    ],
+    "photo": {
+      "url": "https://www.mod.go.jp/en/images/koizumi_20261028a.jpg",
+      "source": "https://www.mod.go.jp/en/article/2026/10/2f87c33ad8344908ba5bc80f7f184caa6607e590.html",
+      "size": [
+        600,
+        400
+      ],
+      "caption": "Министры обороны США и Японии. Архивное фото Министерства обороны Японии, 28 октября 2026 года."
+    },
+    "videos": [
+      {
+        "url": "https://www.dvidshub.net/video/1031888/hegseth-speaks-reagan-national-defense-forum",
+        "label": "Выступление главы Пентагона на форуме, DVIDS, 05.12.2026",
+        "date": "2026-12-05"
+      },
+      {
+        "url": "https://rutube.ru/video/496656126955a0ae7e811e1e09f7717d/",
+        "label": "Архив: обсуждение увеличения оборонных расходов Японии, Первый Новостной, 23.06.2025",
+        "date": "2025-06-23"
+      },
+      {
+        "url": "https://rutube.ru/video/9ed21064245b45bdddb02e561a5f8cd6/",
+        "label": "Архив: заявление премьера Японии о расходах на оборону, Первый Новостной, 25.01.2026",
+        "date": "2026-01-25"
+      }
+    ]
+  },
+  {
+    "key": "baltic",
+    "title": "Франция и страны Балтии договорились о сотрудничестве по безопасности",
+    "sources": [
+      "https://vm.ee/en/news/declaration-intent-french-baltic-cooperation-expose-discourage-and-disrupt-hybrid-operations",
+      "https://www.interfax.ru/world/1133569"
+    ],
+    "photo": {
+      "url": "https://vm.ee/sites/default/files/styles/opengraph/public/2026-12/55605413859_53b90b1969_o.jpg",
+      "source": "https://vm.ee/en/news/estonia-and-france-deepen-cooperation-protect-europe-against-hybrid-threats",
+      "size": [
+        1200,
+        630
+      ],
+      "caption": "Флаги Франции, Евросоюза и Эстонии. Фото МИД Эстонии к сообщению о сотрудничестве."
+    },
+    "videos": [
+      {
+        "url": "https://fr.euronews.com/video/2026/04/23/otan-des-avions-de-combat-francais-pour-defendre-le-ciel-des-pays-baltes",
+        "label": "Архив: франко-балтийское взаимодействие в рамках НАТО, Euronews, 23.04.2026",
+        "date": "2026-04-23"
+      },
+      {
+        "url": "https://www.nato.int/en/multimedia/multimedia/videos/2023/07/11/signing-ceremony-declaration-of-cooperation-on-airspace-between-estonia-latvia-lithuania",
+        "label": "Архив: подписание декларации стран Балтии, НАТО, 11.07.2023",
+        "date": "2023-07-11"
+      },
+      {
+        "url": "https://rutube.ru/video/a5a35fcd6c0e2c24ad1cdaaccab3ee3e/",
+        "label": "Архив: заявление о безопасности стран Балтии, Первый Новостной, 30.03.2025",
+        "date": "2025-03-30"
+      }
+    ]
+  },
+  {
+    "key": "oil",
+    "title": "Глава ЦРУ спрогнозировал снижение нефтяных доходов Ирана",
+    "sources": [
+      "https://apnews.com/article/c94182c9d487e53d61d7f8af4516e247",
+      "https://www.interfax.ru/world/1133620",
+      "https://www.kommersant.ru/doc/9164548",
+      "https://www.rbc.ru/politics/06/12/2026/6b14f7c09546a626fb82ef68",
+      "https://apnews.com/article/9e75a295d3fb01036a73ab0c8fd96e6c"
+    ],
+    "photo": {
+      "url": "https://i.iranintl.com/images/rdk9umy0/production/62c36a2367cc6bb02688d35c94030f91602e1f63-6500x4643.jpg?rect=0,616,6500,3413&w=1200&h=630&q=66&fit=max&auto=format",
+      "source": "https://www.iranintl.com/en/202612068327",
+      "size": [
+        1200,
+        630
+      ],
+      "caption": "Джон Рэтклифф на оборонном форуме имени Рейгана, 5 декабря. Фото Reuters."
+    },
+    "videos": [
+      {
+        "url": "https://www.nbcdfw.com/news/national-international/cia-director-iran-no-more-oil-revenue/4114790/",
+        "label": "Репортаж о прогнозе директора ЦРУ, NBC, 05.12.2026",
+        "date": "2026-12-05"
+      },
+      {
+        "url": "https://rutube.ru/video/527a740a683a9b900d68d5b2f9ac53f1/",
+        "label": "Архив: влияние переговоров США и Ирана на нефтяную отрасль, Москва 24, 18.06.2026",
+        "date": "2026-06-18"
+      },
+      {
+        "url": "https://rutube.ru/video/5863c6bc9f549f928dc5cfa9d02622ca/",
+        "label": "Архив: переговоры США и Ирана и нефтяные цены, Первый канал, 23.04.2026",
+        "date": "2026-04-23"
+      }
+    ]
+  },
+  {
+    "key": "gulf",
+    "title": "Иран предложил создать систему безопасности для Персидского залива",
+    "sources": [
+      "https://www.kommersant.ru/doc/9164440",
+      "https://tass.ru/mezhdunarodnaya-panorama/28388815",
+      "https://abcnews.com/International/wireStory/saudi-arabia-accuses-houthis-port-attack-mideast-news-138686983"
+    ],
+    "photo": {
+      "url": "https://im2.kommersant.ru/Issues.photo2/NEWS/2026/12/05/KMO_206465_00036_1_t263_170031.jpg",
+      "source": "https://www.kommersant.ru/doc/9164440",
+      "description": "283",
+      "size": [
+        680,
+        431
+      ],
+      "caption": "Аббас Арагчи. Фото из материала «Коммерсанта» о Дохийском форуме."
+    },
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=FXZDaDqFQkc",
+        "label": "Интервью Аббаса Арагчи о безопасности Персидского залива, «Аль-Джазира», 05.12.2026",
+        "date": "2026-12-05"
+      },
+      {
+        "url": "https://rutube.ru/video/8a7a5566826178e9ce613a8befbe62a8/",
+        "label": "Прибытие Аббаса Арагчи на форум в Дохе, Знания для всех, 05.12.2026",
+        "date": "2026-12-05"
+      },
+      {
+        "url": "https://rutube.ru/video/23f03d8442aa1f8e2d9ecd2994d5648d/",
+        "label": "Архив: позиция Тегерана по безопасности Персидского залива, Первый канал, 07.02.2026",
+        "date": "2026-02-07"
+      }
+    ]
+  },
+  {
+    "key": "qatar",
+    "title": "Катар предупредил о продлении ограничений на поставки газа",
+    "sources": [
+      "https://qna.org.qa/en/news/news-details?date=5%2F12%2F2026&id=minister-of-state-for-energy-affairs-first-north-field-east-lng-train-will-begin-production-in-first-half-of-2027",
+      "https://www.kommersant.ru/doc/9164413"
+    ],
+    "photo": {
+      "url": "https://pic.rtbcdn.ru/video/2026-09-15/78/10/7810c5253067c6d7daa9ceaa899b3c5c.jpg",
+      "source": "https://rutube.ru/video/65c03ba91189adb4629c9a5907336b1d/",
+      "description": "Как то так. / Катар – в прошлом крупнейший в мире экспортёр СПГ – теперь ведёт переговоры о покупке СПГ у США / 2026-09-15",
+      "size": [
+        640,
+        360
+      ],
+      "caption": "Морской газовый терминал. Тематический кадр из публикации о катарском газе, 15 сентября 2026 года."
+    },
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=nCknVtGXzU4",
+        "label": "Репортаж о заявлении QatarEnergy, Dawn News English, 05.12.2026",
+        "date": "2026-12-05"
+      },
+      {
+        "url": "https://rutube.ru/video/2f8443a1d9439ec3e0e776525c78c44e/",
+        "label": "Архив: о задержке проекта по производству газа в Катаре, Первый Новостной, 10.02.2026",
+        "date": "2026-02-10"
+      },
+      {
+        "url": "https://rutube.ru/video/d38fe9cf5804d87489275d1051d0b10f/",
+        "label": "Архив: контракт Катара на поставку сжиженного газа, Россия 24, 22.11.2022",
+        "date": "2022-11-22"
+      }
+    ]
+  },
+  {
+    "key": "mi6",
+    "title": "Глава британской разведки высказалась об отношениях с Россией",
+    "sources": [
+      "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
+      "https://www.kommersant.ru/doc/9164545"
+    ],
+    "photo": {
+      "url": "https://images.euronews.com/articles/stories/10/02/21/26/1200x675_cmsv2_d405b3b4-92a6-5a70-8fcb-862043b8390f-10022126.jpg",
+      "source": "https://www.euronews.com/2026/12/05/uk-spy-chief-describes-a-new-era-of-unpeace-in-rare-speech-at-doha-forum",
+      "size": [
+        1200,
+        675
+      ],
+      "caption": "Выступление Блейз Метревели на Дохийском форуме, 5 декабря. Фото из материала Euronews."
+    },
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=SspP9RxRd7s",
+        "label": "Выступление Блейз Метревели в Дохе, Sky News, 05.12.2026",
+        "date": "2026-12-05"
+      },
+      {
+        "url": "https://www.euronews.com/2026/12/05/uk-spy-chief-describes-a-new-era-of-unpeace-in-rare-speech-at-doha-forum",
+        "label": "Репортаж о выступлении главы британской разведки, Euronews, 05.12.2026",
+        "date": "2026-12-05"
+      },
+      {
+        "url": "https://news.sky.com/story/frontline-with-russia-is-everywhere-even-in-the-minds-of-our-citizens-mi6-chief-says-13483818",
+        "label": "Архив: репортаж о прежнем выступлении Метревели, Sky News, 15.12.2025",
+        "date": "2025-12-15"
+      }
+    ]
+  },
+  {
+    "key": "nuclear",
+    "title": "Лавров призвал пересмотреть подход к контролю над вооружениями",
+    "sources": [
+      "https://www.interfax.ru/russia/1133564",
+      "https://www.kommersant.ru/doc/9164447",
+      "https://max.ru/MID_Russia/AaJILCDNMGg"
+    ],
+    "photo": {
+      "url": "https://pic.rtbcdn.ru/video/2026-12-05/4b/3b/4b3b6a9e5c503a5e1334df222cec65ea.jpg",
+      "source": "https://rutube.ru/video/3c2b0f53c1c2d3bb2f28a0372005788a/",
+      "description": "ТЕЛЕКАНАЛ ЗВЕЗДА / Лавров обвинил Макрона и Бернема в опасной игре с ядерной угрозой / 2026-12-05",
+      "size": [
+        1280,
+        720
+      ],
+      "caption": "Дохийский форум, 5 декабря. Кадр из репортажа телеканала «Звезда» о выступлении Сергея Лаврова."
+    },
+    "videos": [
+      {
+        "url": "https://rutube.ru/video/4dbd76a4124227d0ec62abe116566d4f/",
+        "label": "Выступление Сергея Лаврова в Дохе, МИД России, 05.12.2026",
+        "date": "2026-12-05"
+      },
+      {
+        "url": "https://rutube.ru/video/999f48367a94ca4a5d9569193dc6d10e/",
+        "label": "Архив: Лавров о переговорах по контролю над вооружениями, RT на русском, 27.04.2025",
+        "date": "2025-04-27"
+      },
+      {
+        "url": "https://rutube.ru/video/2477a5fa970cb100f1b56587fca5a38b/",
+        "label": "Архив: заявления Лаврова о ядерных испытаниях и ДСНВ, ТАСС, 11.11.2025",
+        "date": "2025-11-11"
+      }
+    ]
+  },
+  {
+    "key": "europe",
+    "title": "Кремль прокомментировал возможное участие Европы в переговорах по Украине",
+    "sources": [
+      "https://www.kommersant.ru/doc/9164409",
+      "https://www.kommersant.ru/doc/9164438"
+    ],
+    "photo": {
+      "url": "https://pic.rtbcdn.ru/video/2026-12-05/ec/44/ec44d00d10e31a4b5f7423330addf8ed.jpg",
+      "source": "https://rutube.ru/video/72b96e3f3b7e6058a5a4b4cd776a6481/",
+      "description": "kpvideos / Песков заявил, что продолжение процесса по Украине с Европой может быть бесполезным / 2026-12-05",
+      "size": [
+        640,
+        360
+      ],
+      "caption": "Дмитрий Песков. Кадр из публикации «Комсомольской правды», 5 декабря."
+    },
+    "videos": [
+      {
+        "url": "https://rutube.ru/video/3220bac671b3fb45470feca01f6be981/",
+        "label": "Заявление Дмитрия Пескова об участии Европы в переговорах, Комсомольская правда, 05.12.2026",
+        "date": "2026-12-05"
+      },
+      {
+        "url": "https://rutube.ru/video/079705dae027971850715f4deb413d2a/",
+        "label": "Предыдущее заявление Пескова о Франции и Великобритании, Комсомольская правда, 04.12.2026",
+        "date": "2026-12-04"
+      },
+      {
+        "url": "https://rutube.ru/video/8167cd2412f305e295349f9530a742d9/",
+        "label": "Архив: Песков об условиях участия Европы в переговорах, kpvideos, 13.11.2026",
+        "date": "2026-11-13"
+      }
+    ]
+  },
+  {
+    "key": "cia",
+    "title": "Директор ЦРУ рассказал о контактах с российскими спецслужбами",
+    "sources": [
+      "https://www.kommersant.ru/doc/9164535",
+      "https://www.kommersant.ru/doc/9164597",
+      "https://www.rbc.ru/politics/06/12/2026/6b1512e270ba36ef46e04ad3",
+      "https://www.reaganfoundation.org/reagan-institute/press-releases/omb-director-russell-vought-cia-director-john-ratcliffe-to-speak-during-saturday"
+    ],
+    "photo": {
+      "url": "https://im2.kommersant.ru/Issues.photo2/NEWS/2026/12/06/KMO_120232_38402_1_t263_114008.jpg",
+      "source": "https://www.kommersant.ru/doc/9164597",
+      "description": "226",
+      "size": [
+        680,
+        453
+      ],
+      "caption": "Джон Рэтклифф. Тематическое фото из материала «Коммерсанта»."
+    },
+    "videos": [
+      {
+        "url": "https://rutube.ru/video/79110bf947256c11ab475e07602f5b1d/",
+        "label": "Комментарий главы ЦРУ о поездке в Москву, ZR TV, 06.12.2026",
+        "date": "2026-12-06"
+      },
+      {
+        "url": "https://rutube.ru/video/5f41865ff12bbde89b0e0e42df7987db/",
+        "label": "Архив: сообщение о приезде Рэтклиффа в Москву, Первый Севастопольский, 25.08.2026",
+        "date": "2026-08-25"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=F4WQwboBtQ0",
+        "label": "Смежное: запись площадки Форума имени Рейгана, NTD, 05.12.2026",
+        "date": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "key": "france",
+    "title": "Франция объявила о сокращении туристических виз для россиян",
+    "sources": [
+      "https://www.interfax.ru/world/1133586",
+      "https://www.kommersant.ru/doc/9164474"
+    ],
+    "photo": {
+      "url": "https://im2.kommersant.ru/Issues.photo2/NEWS/2026/12/05/KMO_162543_87582_1_t254_202438.jpg",
+      "source": "https://www.kommersant.ru/doc/9164474",
+      "description": "268",
+      "size": [
+        680,
+        510
+      ],
+      "caption": "Жан-Ноэль Барро. Фото из материала «Коммерсанта» о визовом решении Франции."
+    },
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=X2RuS6MdTD4",
+        "label": "Заявление Жан-Ноэля Барро о сокращении выдачи виз, 05.12.2026",
+        "date": "2026-12-05"
+      },
+      {
+        "url": "https://www.tf1info.fr/international/guerre-en-ukraine-la-france-va-diviser-par-deux-les-visas-touristiques-delivres-aux-russes-2480092.html",
+        "label": "Репортаж о решении Франции, TF1, 05.12.2026",
+        "date": "2026-12-05"
+      },
+      {
+        "url": "https://rutube.ru/video/3607f17f6080ea11cc771905dd7ab6c5/",
+        "label": "Архив: сюжет о прежних правилах выдачи виз Францией, Военная  Аналитика:  Новости дня СВО, 30.03.2022",
+        "date": "2022-03-30"
+      }
+    ]
+  },
+  {
+    "key": "ice",
+    "title": "В Петербурге спустили на воду атомный ледокол «Ленинград»",
+    "sources": [
+      "https://www.interfax.ru/russia/1133579",
+      "https://www.kommersant.ru/doc/9164456"
+    ],
+    "photo": {
+      "url": "https://www.interfax.ru/ftproot/textphotos/2026/12/05/vvp1200.jpg",
+      "source": "https://www.interfax.ru/russia/1133579",
+      "description": "640",
+      "size": [
+        1200,
+        700
+      ],
+      "caption": "Владимир Путин на церемонии спуска ледокола «Ленинград», 5 декабря. Фото из материала «Интерфакса»."
+    },
+    "videos": [
+      {
+        "url": "https://rutube.ru/video/eecac6c3b5e9ce5a4bb26b0774e0ca1e/",
+        "label": "Кремлёвская запись церемонии спуска на воду, Кремль. Новости, 05.12.2026",
+        "date": "2026-12-05"
+      },
+      {
+        "url": "https://rutube.ru/video/2f8e76d1c054d0922b288fd469096621/",
+        "label": "Репортаж об истории названия ледокола, Пятый канал НОВОСТИ, 06.12.2026",
+        "date": "2026-12-06"
+      },
+      {
+        "url": "https://rutube.ru/video/a294801a141f1ee037157c69dabb6fe2/",
+        "label": "Репортаж РБК о спуске на воду на Балтийском заводе, РБК, 05.12.2026",
+        "date": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "key": "line",
+    "title": "Путин на следующей неделе проведёт прямую линию",
+    "sources": [
+      "https://www.1tv.ru/news/2026-12-06/560821",
+      "https://www.interfax.ru/russia/1133656",
+      "https://tass.ru/politika/28388869"
+    ],
+    "photo": {
+      "url": "https://static.1tv.ru/uploads/video/material/splash/2026/12/06/1122873/_original/1122873_9a6fde5432.jpg",
+      "source": "https://www.1tv.ru/news/2026-12-06/560821",
+      "size": [
+        1920,
+        1080
+      ],
+      "caption": "Приём обращений на программу «Итоги года». Кадр из сюжета Первого канала, 6 декабря."
+    },
+    "videos": [
+      {
+        "url": "https://www.1tv.ru/news/2026-12-06/560821",
+        "label": "Подготовка к программе «Итоги года», Первый канал, 06.12.2026",
+        "date": "2026-12-06"
+      },
+      {
+        "url": "https://rutube.ru/video/ad4f6c5c938e6ff8e66523a5edb80d67/",
+        "label": "Архив: прямая линия 2024 года, Москва 24, 19.12.2024",
+        "date": "2024-12-19"
+      },
+      {
+        "url": "https://rutube.ru/video/65a6cfdcfad3ebc5cf0c9add52048d73/",
+        "label": "Архив: прямая линия 2025 года, Москва 24, 19.12.2025",
+        "date": "2025-12-19"
+      }
+    ]
+  }
+]

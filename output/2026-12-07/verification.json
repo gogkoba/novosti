@@ -1,0 +1,317 @@
+{
+  "news": 35,
+  "photos": 35,
+  "video_links": 105,
+  "stories_with_three_videos": 35,
+  "speech_words": 2258,
+  "announcement_words": 37,
+  "missing_photos": [],
+  "missing_videos": {},
+  "Новости_2026-12-07.docx": {
+    "bytes": 3602036,
+    "sha256": "f61b472fda37b043c5eb2077ca7ef9a8c065d9f928216e0ba4b683e542cafc71"
+  },
+  "Речь_2026-12-07.docx": {
+    "bytes": 46329,
+    "sha256": "ba823643d80f3ff0a2ee5e9f8520bb9f463aee987dc18ccca7c2ba19146db158"
+  },
+  "Новости_render": [
+    {
+      "page": 1,
+      "pictures": 1,
+      "bottom": 565.6,
+      "words": 102
+    },
+    {
+      "page": 2,
+      "pictures": 1,
+      "bottom": 457.5,
+      "words": 114
+    },
+    {
+      "page": 3,
+      "pictures": 1,
+      "bottom": 534.6,
+      "words": 130
+    },
+    {
+      "page": 4,
+      "pictures": 1,
+      "bottom": 509.5,
+      "words": 134
+    },
+    {
+      "page": 5,
+      "pictures": 1,
+      "bottom": 498.2,
+      "words": 127
+    },
+    {
+      "page": 6,
+      "pictures": 1,
+      "bottom": 510.1,
+      "words": 112
+    },
+    {
+      "page": 7,
+      "pictures": 1,
+      "bottom": 535.4,
+      "words": 122
+    },
+    {
+      "page": 8,
+      "pictures": 1,
+      "bottom": 546.4,
+      "words": 131
+    },
+    {
+      "page": 9,
+      "pictures": 1,
+      "bottom": 518.6,
+      "words": 134
+    },
+    {
+      "page": 10,
+      "pictures": 1,
+      "bottom": 465.2,
+      "words": 106
+    },
+    {
+      "page": 11,
+      "pictures": 1,
+      "bottom": 534.6,
+      "words": 145
+    },
+    {
+      "page": 12,
+      "pictures": 1,
+      "bottom": 527.6,
+      "words": 145
+    },
+    {
+      "page": 13,
+      "pictures": 1,
+      "bottom": 559.7,
+      "words": 129
+    },
+    {
+      "page": 14,
+      "pictures": 1,
+      "bottom": 498.2,
+      "words": 115
+    },
+    {
+      "page": 15,
+      "pictures": 1,
+      "bottom": 534.6,
+      "words": 141
+    },
+    {
+      "page": 16,
+      "pictures": 1,
+      "bottom": 518.2,
+      "words": 138
+    },
+    {
+      "page": 17,
+      "pictures": 1,
+      "bottom": 551.2,
+      "words": 129
+    },
+    {
+      "page": 18,
+      "pictures": 1,
+      "bottom": 534.1,
+      "words": 128
+    },
+    {
+      "page": 19,
+      "pictures": 1,
+      "bottom": 552.4,
+      "words": 111
+    },
+    {
+      "page": 20,
+      "pictures": 1,
+      "bottom": 507.7,
+      "words": 107
+    },
+    {
+      "page": 21,
+      "pictures": 1,
+      "bottom": 497.8,
+      "words": 117
+    },
+    {
+      "page": 22,
+      "pictures": 1,
+      "bottom": 510.0,
+      "words": 120
+    },
+    {
+      "page": 23,
+      "pictures": 1,
+      "bottom": 538.5,
+      "words": 111
+    },
+    {
+      "page": 24,
+      "pictures": 1,
+      "bottom": 519.5,
+      "words": 103
+    },
+    {
+      "page": 25,
+      "pictures": 1,
+      "bottom": 558.3,
+      "words": 116
+    },
+    {
+      "page": 26,
+      "pictures": 1,
+      "bottom": 587.6,
+      "words": 137
+    },
+    {
+      "page": 27,
+      "pictures": 1,
+      "bottom": 466.4,
+      "words": 90
+    },
+    {
+      "page": 28,
+      "pictures": 1,
+      "bottom": 482.4,
+      "words": 109
+    },
+    {
+      "page": 29,
+      "pictures": 1,
+      "bottom": 558.3,
+      "words": 121
+    },
+    {
+      "page": 30,
+      "pictures": 1,
+      "bottom": 498.2,
+      "words": 126
+    },
+    {
+      "page": 31,
+      "pictures": 1,
+      "bottom": 506.3,
+      "words": 111
+    },
+    {
+      "page": 32,
+      "pictures": 1,
+      "bottom": 523.6,
+      "words": 111
+    },
+    {
+      "page": 33,
+      "pictures": 1,
+      "bottom": 523.5,
+      "words": 111
+    },
+    {
+      "page": 34,
+      "pictures": 1,
+      "bottom": 514.1,
+      "words": 125
+    },
+    {
+      "page": 35,
+      "pictures": 1,
+      "bottom": 523.6,
+      "words": 101
+    }
+  ],
+  "Речь_render": [
+    {
+      "page": 1,
+      "pictures": 0,
+      "bottom": 726.0,
+      "words": 219
+    },
+    {
+      "page": 2,
+      "pictures": 0,
+      "bottom": 648.3,
+      "words": 205
+    },
+    {
+      "page": 3,
+      "pictures": 0,
+      "bottom": 648.3,
+      "words": 209
+    },
+    {
+      "page": 4,
+      "pictures": 0,
+      "bottom": 730.7,
+      "words": 263
+    },
+    {
+      "page": 5,
+      "pictures": 0,
+      "bottom": 648.3,
+      "words": 222
+    },
+    {
+      "page": 6,
+      "pictures": 0,
+      "bottom": 624.1,
+      "words": 203
+    },
+    {
+      "page": 7,
+      "pictures": 0,
+      "bottom": 600.0,
+      "words": 175
+    },
+    {
+      "page": 8,
+      "pictures": 0,
+      "bottom": 730.7,
+      "words": 237
+    },
+    {
+      "page": 9,
+      "pictures": 0,
+      "bottom": 575.8,
+      "words": 185
+    },
+    {
+      "page": 10,
+      "pictures": 0,
+      "bottom": 575.8,
+      "words": 188
+    },
+    {
+      "page": 11,
+      "pictures": 0,
+      "bottom": 610.0,
+      "words": 194
+    }
+  ],
+  "verified_three_video_hyperlinks_per_story": true,
+  "video_verification": "105 dated links, three distinct recordings per story. Publisher pages, individual video metadata, publication or filming dates and descriptions checked. Related and archive recordings are labelled. Full playback of all videos was not independently verified.",
+  "photo_verification": "35 horizontal images embedded and rendered. No within-issue duplicates or matches against 208 archive images from 22 dated folders; exact image content and cropped fingerprints compared.",
+  "legal_verification": "Budanov marking present in digest, speech and image caption. Official registry pages, latest additions and targeted checks consulted. The complete foreign-agent registry export and FSB/Rosfinmonitoring full-list endpoints returned HTTP 503; complete registry-level verification could not be certified.",
+  "distinct_video_urls": 96,
+  "video_pages_without_dates": [],
+  "video_pages_without_marker": [],
+  "speech_estimated_minutes_at_130_145_wpm": [
+    15.6,
+    17.4
+  ],
+  "visual_review": {
+    "digest_pages": 35,
+    "speech_pages": 11,
+    "all_pages_inspected": true,
+    "clipped_text": false,
+    "missing_images": false,
+    "checked_at_moscow": "2026-12-07T12:46:20.149874+03:00"
+  }
+}

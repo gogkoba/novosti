@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-07",
+  "status": "sent",
+  "recipient": "koba65480@gmail.com",
+  "subject": "Новости и речь — 07.12.2026",
+  "gmail_message_id": "1a24fe62119422da",
+  "sent_at_moscow": "2026-12-07T12:46:50+03:00",
+  "sent_label_verified": true,
+  "attachment_filenames_and_sizes_verified": true,
+  "attachments": [
+    {
+      "filename": "Новости_2026-12-07.docx",
+      "bytes": 3602036,
+      "sha256": "f61b472fda37b043c5eb2077ca7ef9a8c065d9f928216e0ba4b683e542cafc71"
+    },
+    {
+      "filename": "Речь_2026-12-07.docx",
+      "bytes": 46329,
+      "sha256": "ba823643d80f3ff0a2ee5e9f8520bb9f463aee987dc18ccca7c2ba19146db158"
+    }
+  ],
+  "repository_rules_commit": "f3531c1fc5794268ff327b1443d9f7ddc9817fb9",
+  "news": 35,
+  "photos": 35,
+  "video_links": 105,
+  "distinct_video_urls": 96,
+  "docx_opened": true,
+  "all_pages_visually_reviewed": true,
+  "limitations": [
+    "Full video playback not independently verified; pages, dates and metadata checked.",
+    "Full official legal-registry exports returned HTTP 503; complete registry-level verification unavailable."
+  ]
+}

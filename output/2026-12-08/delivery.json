@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-08",
+  "email_status": "sent",
+  "sent_at_moscow": "2026-12-08T12:52:20+03:00",
+  "subject": "Новости и речь — 08.12.2026",
+  "attachments": [
+    {
+      "filename": "Новости_2026-12-08.docx",
+      "bytes": 3995666,
+      "sha256": "53bef854551673fcab6ebc91cbad0f7e12db0f003384e32fd0da2e3589562b3e"
+    },
+    {
+      "filename": "Речь_2026-12-08.docx",
+      "bytes": 46381,
+      "sha256": "51ddaf0bbc01f50220699156e8ad29234fc2d0d283d822b8d905b2a2d2e38495"
+    }
+  ],
+  "verification": "Read back SENT message; both attachment filenames and byte sizes match the generated files.",
+  "limits": [
+    "Complete official registry exports returned HTTP 503; full registry-level checking not certified.",
+    "Video dates and players checked; full playback of every recording not certified."
+  ],
+  "word_files": "Delivered in task result and as email attachments; binaries are not stored in this source archive."
+}

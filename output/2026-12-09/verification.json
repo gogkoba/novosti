@@ -1,0 +1,359 @@
+{
+  "news": 35,
+  "photos": 35,
+  "video_links": 105,
+  "stories_with_three_videos": 35,
+  "speech_words": 2363,
+  "announcement_words": 38,
+  "missing_photos": [],
+  "missing_videos": {},
+  "Новости_2026-12-09.docx": {
+    "bytes": 4425640,
+    "sha256": "7ff453f1efa7a1376bc9175560f854f3fd8a67c8d4e3b13475fefebb69ed0c4e"
+  },
+  "Речь_2026-12-09.docx": {
+    "bytes": 46595,
+    "sha256": "8c7361543cb9758740751169d9f2213a0aa747785973e36443b33af6da0add07"
+  },
+  "Новости_render": [
+    {
+      "page": 1,
+      "pictures": 1,
+      "bottom": 577.5,
+      "words": 131
+    },
+    {
+      "page": 2,
+      "pictures": 1,
+      "bottom": 507.4,
+      "words": 129
+    },
+    {
+      "page": 3,
+      "pictures": 1,
+      "bottom": 566.3,
+      "words": 125
+    },
+    {
+      "page": 4,
+      "pictures": 1,
+      "bottom": 540.9,
+      "words": 126
+    },
+    {
+      "page": 5,
+      "pictures": 1,
+      "bottom": 558.4,
+      "words": 142
+    },
+    {
+      "page": 6,
+      "pictures": 1,
+      "bottom": 510.1,
+      "words": 138
+    },
+    {
+      "page": 7,
+      "pictures": 1,
+      "bottom": 510.1,
+      "words": 124
+    },
+    {
+      "page": 8,
+      "pictures": 1,
+      "bottom": 510.1,
+      "words": 127
+    },
+    {
+      "page": 9,
+      "pictures": 1,
+      "bottom": 530.6,
+      "words": 143
+    },
+    {
+      "page": 10,
+      "pictures": 1,
+      "bottom": 530.6,
+      "words": 154
+    },
+    {
+      "page": 11,
+      "pictures": 1,
+      "bottom": 558.4,
+      "words": 152
+    },
+    {
+      "page": 12,
+      "pictures": 1,
+      "bottom": 542.4,
+      "words": 149
+    },
+    {
+      "page": 13,
+      "pictures": 1,
+      "bottom": 530.6,
+      "words": 149
+    },
+    {
+      "page": 14,
+      "pictures": 1,
+      "bottom": 530.6,
+      "words": 141
+    },
+    {
+      "page": 15,
+      "pictures": 1,
+      "bottom": 583.6,
+      "words": 143
+    },
+    {
+      "page": 16,
+      "pictures": 1,
+      "bottom": 518.4,
+      "words": 142
+    },
+    {
+      "page": 17,
+      "pictures": 1,
+      "bottom": 542.5,
+      "words": 144
+    },
+    {
+      "page": 18,
+      "pictures": 1,
+      "bottom": 542.5,
+      "words": 140
+    },
+    {
+      "page": 19,
+      "pictures": 1,
+      "bottom": 542.5,
+      "words": 138
+    },
+    {
+      "page": 20,
+      "pictures": 1,
+      "bottom": 530.6,
+      "words": 136
+    },
+    {
+      "page": 21,
+      "pictures": 1,
+      "bottom": 575.5,
+      "words": 157
+    },
+    {
+      "page": 22,
+      "pictures": 1,
+      "bottom": 546.4,
+      "words": 147
+    },
+    {
+      "page": 23,
+      "pictures": 1,
+      "bottom": 567.6,
+      "words": 142
+    },
+    {
+      "page": 24,
+      "pictures": 1,
+      "bottom": 547.2,
+      "words": 132
+    },
+    {
+      "page": 25,
+      "pictures": 1,
+      "bottom": 510.1,
+      "words": 132
+    },
+    {
+      "page": 26,
+      "pictures": 1,
+      "bottom": 510.0,
+      "words": 128
+    },
+    {
+      "page": 27,
+      "pictures": 1,
+      "bottom": 498.2,
+      "words": 136
+    },
+    {
+      "page": 28,
+      "pictures": 1,
+      "bottom": 521.7,
+      "words": 136
+    },
+    {
+      "page": 29,
+      "pictures": 1,
+      "bottom": 510.1,
+      "words": 128
+    },
+    {
+      "page": 30,
+      "pictures": 1,
+      "bottom": 522.0,
+      "words": 130
+    },
+    {
+      "page": 31,
+      "pictures": 1,
+      "bottom": 526.0,
+      "words": 136
+    },
+    {
+      "page": 32,
+      "pictures": 1,
+      "bottom": 510.1,
+      "words": 125
+    },
+    {
+      "page": 33,
+      "pictures": 1,
+      "bottom": 614.5,
+      "words": 143
+    },
+    {
+      "page": 34,
+      "pictures": 1,
+      "bottom": 510.1,
+      "words": 126
+    },
+    {
+      "page": 35,
+      "pictures": 1,
+      "bottom": 531.2,
+      "words": 137
+    }
+  ],
+  "Речь_render": [
+    {
+      "page": 1,
+      "pictures": 0,
+      "bottom": 726.0,
+      "words": 219
+    },
+    {
+      "page": 2,
+      "pictures": 0,
+      "bottom": 648.3,
+      "words": 191
+    },
+    {
+      "page": 3,
+      "pictures": 0,
+      "bottom": 624.1,
+      "words": 209
+    },
+    {
+      "page": 4,
+      "pictures": 0,
+      "bottom": 648.3,
+      "words": 208
+    },
+    {
+      "page": 5,
+      "pictures": 0,
+      "bottom": 672.4,
+      "words": 213
+    },
+    {
+      "page": 6,
+      "pictures": 0,
+      "bottom": 600.0,
+      "words": 204
+    },
+    {
+      "page": 7,
+      "pictures": 0,
+      "bottom": 648.3,
+      "words": 203
+    },
+    {
+      "page": 8,
+      "pictures": 0,
+      "bottom": 624.1,
+      "words": 201
+    },
+    {
+      "page": 9,
+      "pictures": 0,
+      "bottom": 624.1,
+      "words": 203
+    },
+    {
+      "page": 10,
+      "pictures": 0,
+      "bottom": 600.0,
+      "words": 196
+    },
+    {
+      "page": 11,
+      "pictures": 0,
+      "bottom": 648.3,
+      "words": 209
+    },
+    {
+      "page": 12,
+      "pictures": 0,
+      "bottom": 479.2,
+      "words": 150
+    }
+  ],
+  "verified_three_video_hyperlinks_per_story": true,
+  "video_verification": "105 dated video links (93 distinct URLs), three different URLs per story. Publisher pages, individual metadata, publication or filming dates, titles and descriptions checked. Related and archive recordings are labelled. Full playback and absence of all footage overlap were not independently verified.",
+  "photo_verification": "35 horizontal images embedded and rendered. No within-issue duplicates or matches against 278 archive images from 24 dated folders; exact image content and cropped fingerprints compared.",
+  "legal_verification": "Official registry pages, latest additions and targeted checks consulted. The complete foreign-agent and undesirable-organization exports and FSB/Rosfinmonitoring full-list endpoints returned HTTP 503; complete registry-level verification could not be certified.",
+  "distinct_video_urls": 93,
+  "video_pages_without_dates": [],
+  "video_pages_without_marker": [],
+  "speech_estimated_minutes_at_130_145_wpm": [
+    16.3,
+    18.2
+  ],
+  "complete_document_visual_review": true,
+  "digest_pages": 35,
+  "speech_pages": 12,
+  "article_created": false,
+  "speech_story_sentence_counts": [
+    4,
+    5,
+    5,
+    6,
+    5,
+    4,
+    4,
+    6,
+    7,
+    7,
+    7,
+    5,
+    6,
+    7,
+    7,
+    5,
+    5,
+    6,
+    6,
+    7,
+    6,
+    7,
+    7,
+    6,
+    7,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    7,
+    5,
+    6,
+    5
+  ],
+  "source_correction": "Official inspectors report gives $46.6 billion as of 30 September, not costs incurred only during the third quarter. Arms-sale notifications were not described as actual deliveries.",
+  "repository_rules_revision": "2026-12-05",
+  "repository_main_read_sha": "2bee47fd66fc8e230b7c6c69a4fee28826432e06"
+}

@@ -1,0 +1,24 @@
+{
+  "issue_date": "2026-12-09",
+  "status": "sent",
+  "sent_at_moscow": "2026-12-09T12:43:51+03:00",
+  "provider_sent_label_verified": true,
+  "attachment_names_and_sizes_verified": true,
+  "files": [
+    {
+      "name": "Новости_2026-12-09.docx",
+      "bytes": 4425640,
+      "sha256": "7ff453f1efa7a1376bc9175560f854f3fd8a67c8d4e3b13475fefebb69ed0c4e"
+    },
+    {
+      "name": "Речь_2026-12-09.docx",
+      "bytes": 46595,
+      "sha256": "8c7361543cb9758740751169d9f2213a0aa747785973e36443b33af6da0add07"
+    }
+  ],
+  "limitations": [
+    "Complete official registry exports returned HTTP 503; complete registry-level verification could not be certified.",
+    "Full playback of all videos was not independently verified."
+  ],
+  "duplicate_send_prevention": "Sent-mail search and output delivery record must be checked before any future attempt for this issue date."
+}

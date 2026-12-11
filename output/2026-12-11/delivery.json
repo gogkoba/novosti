@@ -1,0 +1,14 @@
+{
+  "issue_date": "2026-12-11",
+  "status": "sent",
+  "sent_at_moscow": "2026-12-11T12:52:23+03:00",
+  "transport": "Gmail",
+  "attachment_count": 2,
+  "sent_message_and_attachment_names_and_sizes_verified": true,
+  "duplicate_preflight_performed": true,
+  "resend": false,
+  "documents_prepared": true,
+  "legal_registry_verification_complete": false,
+  "publication_clearance": "incomplete_legal_registry_verification",
+  "limitations_disclosed_in_email": true
+}

@@ -1,0 +1,355 @@
+{
+  "news": 35,
+  "photos": 35,
+  "video_links": 105,
+  "stories_with_three_videos": 35,
+  "speech_words": 2320,
+  "announcement_words": 39,
+  "missing_photos": [],
+  "missing_videos": {},
+  "Новости_2026-12-11.docx": {
+    "bytes": 4513585,
+    "sha256": "20cefae8bc91c850fcdcab73f1f8ecad5176054cf5baa31d66e9ca04476085c5"
+  },
+  "Речь_2026-12-11.docx": {
+    "bytes": 46228,
+    "sha256": "7a16c00d4fa555f866c88d2332d277896da6114b20e8dff9d4ba1006f2d904c8"
+  },
+  "Новости_render": [
+    {
+      "page": 1,
+      "pictures": 1,
+      "bottom": 583.9,
+      "words": 138
+    },
+    {
+      "page": 2,
+      "pictures": 1,
+      "bottom": 533.2,
+      "words": 132
+    },
+    {
+      "page": 3,
+      "pictures": 1,
+      "bottom": 506.1,
+      "words": 129
+    },
+    {
+      "page": 4,
+      "pictures": 1,
+      "bottom": 582.1,
+      "words": 125
+    },
+    {
+      "page": 5,
+      "pictures": 1,
+      "bottom": 531.8,
+      "words": 110
+    },
+    {
+      "page": 6,
+      "pictures": 1,
+      "bottom": 541.4,
+      "words": 156
+    },
+    {
+      "page": 7,
+      "pictures": 1,
+      "bottom": 542.4,
+      "words": 144
+    },
+    {
+      "page": 8,
+      "pictures": 1,
+      "bottom": 564.3,
+      "words": 154
+    },
+    {
+      "page": 9,
+      "pictures": 1,
+      "bottom": 583.7,
+      "words": 143
+    },
+    {
+      "page": 10,
+      "pictures": 1,
+      "bottom": 542.5,
+      "words": 156
+    },
+    {
+      "page": 11,
+      "pictures": 1,
+      "bottom": 531.4,
+      "words": 147
+    },
+    {
+      "page": 12,
+      "pictures": 1,
+      "bottom": 602.9,
+      "words": 158
+    },
+    {
+      "page": 13,
+      "pictures": 1,
+      "bottom": 602.6,
+      "words": 154
+    },
+    {
+      "page": 14,
+      "pictures": 1,
+      "bottom": 567.1,
+      "words": 154
+    },
+    {
+      "page": 15,
+      "pictures": 1,
+      "bottom": 630.4,
+      "words": 151
+    },
+    {
+      "page": 16,
+      "pictures": 1,
+      "bottom": 583.6,
+      "words": 154
+    },
+    {
+      "page": 17,
+      "pictures": 1,
+      "bottom": 544.2,
+      "words": 136
+    },
+    {
+      "page": 18,
+      "pictures": 1,
+      "bottom": 546.6,
+      "words": 143
+    },
+    {
+      "page": 19,
+      "pictures": 1,
+      "bottom": 582.1,
+      "words": 138
+    },
+    {
+      "page": 20,
+      "pictures": 1,
+      "bottom": 594.8,
+      "words": 154
+    },
+    {
+      "page": 21,
+      "pictures": 1,
+      "bottom": 531.6,
+      "words": 124
+    },
+    {
+      "page": 22,
+      "pictures": 1,
+      "bottom": 545.4,
+      "words": 143
+    },
+    {
+      "page": 23,
+      "pictures": 1,
+      "bottom": 595.5,
+      "words": 172
+    },
+    {
+      "page": 24,
+      "pictures": 1,
+      "bottom": 546.5,
+      "words": 143
+    },
+    {
+      "page": 25,
+      "pictures": 1,
+      "bottom": 595.5,
+      "words": 148
+    },
+    {
+      "page": 26,
+      "pictures": 1,
+      "bottom": 599.4,
+      "words": 150
+    },
+    {
+      "page": 27,
+      "pictures": 1,
+      "bottom": 618.5,
+      "words": 158
+    },
+    {
+      "page": 28,
+      "pictures": 1,
+      "bottom": 600.2,
+      "words": 152
+    },
+    {
+      "page": 29,
+      "pictures": 1,
+      "bottom": 614.5,
+      "words": 164
+    },
+    {
+      "page": 30,
+      "pictures": 1,
+      "bottom": 582.1,
+      "words": 143
+    },
+    {
+      "page": 31,
+      "pictures": 1,
+      "bottom": 575.0,
+      "words": 152
+    },
+    {
+      "page": 32,
+      "pictures": 1,
+      "bottom": 562.4,
+      "words": 137
+    },
+    {
+      "page": 33,
+      "pictures": 1,
+      "bottom": 560.0,
+      "words": 144
+    },
+    {
+      "page": 34,
+      "pictures": 1,
+      "bottom": 598.0,
+      "words": 146
+    },
+    {
+      "page": 35,
+      "pictures": 1,
+      "bottom": 599.5,
+      "words": 159
+    }
+  ],
+  "Речь_render": [
+    {
+      "page": 1,
+      "pictures": 0,
+      "bottom": 701.9,
+      "words": 217
+    },
+    {
+      "page": 2,
+      "pictures": 0,
+      "bottom": 730.7,
+      "words": 231
+    },
+    {
+      "page": 3,
+      "pictures": 0,
+      "bottom": 600.0,
+      "words": 199
+    },
+    {
+      "page": 4,
+      "pictures": 0,
+      "bottom": 672.4,
+      "words": 215
+    },
+    {
+      "page": 5,
+      "pictures": 0,
+      "bottom": 648.3,
+      "words": 195
+    },
+    {
+      "page": 6,
+      "pictures": 0,
+      "bottom": 575.8,
+      "words": 188
+    },
+    {
+      "page": 7,
+      "pictures": 0,
+      "bottom": 600.0,
+      "words": 208
+    },
+    {
+      "page": 8,
+      "pictures": 0,
+      "bottom": 672.4,
+      "words": 215
+    },
+    {
+      "page": 9,
+      "pictures": 0,
+      "bottom": 672.4,
+      "words": 218
+    },
+    {
+      "page": 10,
+      "pictures": 0,
+      "bottom": 600.0,
+      "words": 188
+    },
+    {
+      "page": 11,
+      "pictures": 0,
+      "bottom": 672.4,
+      "words": 203
+    },
+    {
+      "page": 12,
+      "pictures": 0,
+      "bottom": 300.2,
+      "words": 85
+    }
+  ],
+  "verified_three_video_hyperlinks_per_story": true,
+  "video_verification": "105 dated links, three distinct recordings per story. Publisher pages, individual video metadata, publication or filming dates and descriptions checked. Related and archive recordings are labelled. Full playback of all videos was not independently verified.",
+  "photo_verification": "35 horizontal images embedded and rendered. No within-issue duplicates or matches against 330 archive images from 24 dated folders; exact image content and cropped fingerprints compared.",
+  "legal_verification": "Official registry pages, latest additions and targeted checks consulted. The complete foreign-agent and undesirable-organization exports returned HTTP 503. The FSB federal list dated 24.11.2026 was retrieved via HTTP and read; complete Ministry of Justice registry-level verification could not be certified.",
+  "distinct_video_urls": 98,
+  "video_pages_without_dates": [],
+  "video_pages_without_marker": [],
+  "speech_estimated_minutes_at_130_145_wpm": [
+    16.0,
+    17.8
+  ],
+  "issue_date": "2026-12-11",
+  "timezone": "Europe/Moscow",
+  "repository_branch": "main",
+  "repository_rules_head": "7493b225129d9948ce1ec3fba701fcb9db90dafc",
+  "nominal_window": [
+    "2026-12-10T12:00:00+03:00",
+    "2026-12-11T12:00:00+03:00"
+  ],
+  "window_tolerance_hours": 2,
+  "candidates": 981,
+  "article_created": false,
+  "publication_clearance": "incomplete_legal_registry_verification",
+  "legal_registry_verification_complete": false,
+  "visual_review": {
+    "digest_pages": 35,
+    "speech_pages": 12,
+    "all_pages_inspected": true,
+    "clipped_text_found": false,
+    "photos_opened_and_rendered": 35
+  },
+  "photo_duplicate_check": {
+    "photos": 35,
+    "archive_photos": 330,
+    "archive_folders": 24,
+    "within_issue": [],
+    "archive_matches": []
+  },
+  "speech_all_digest_stories": 35,
+  "speech_paragraph_sentence_range": [
+    4,
+    8
+  ],
+  "announcement_estimated_seconds_at_130_145_wpm": [
+    16.1,
+    18.0
+  ],
+  "limitations": [
+    "Complete Ministry of Justice foreign-agent and undesirable-organization exports returned HTTP 503. The official registry interface loaded without records, and search did not return data after a reload. Official update notices and targeted source checks were consulted, and the FSB federal list dated 24.11.2026 was retrieved via HTTP and read. Complete registry-level marking verification could not be certified; no claim of publication clearance is made.",
+    "Video publisher pages, individual metadata, dates and descriptions were checked; full playback of every recording was not independently verified. Archive and related recordings are explicitly labelled."
+  ]
+}

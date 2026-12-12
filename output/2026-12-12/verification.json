@@ -1,0 +1,357 @@
+{
+  "news": 35,
+  "photos": 35,
+  "video_links": 105,
+  "stories_with_three_videos": 35,
+  "speech_words": 2371,
+  "announcement_words": 37,
+  "missing_photos": [],
+  "missing_videos": {},
+  "Новости_2026-12-12.docx": {
+    "bytes": 4450039,
+    "sha256": "5bdcded79b443835f1e892a9d7ba7edad17a5573d62394376aa99e3dcd896e2d"
+  },
+  "Речь_2026-12-12.docx": {
+    "bytes": 46506,
+    "sha256": "dd918664e5da87b217b09be08fbb191f89ba26d9b7a1f880010011611b9f785e"
+  },
+  "Новости_render": [
+    {
+      "page": 1,
+      "pictures": 1,
+      "bottom": 600.0,
+      "words": 152
+    },
+    {
+      "page": 2,
+      "pictures": 1,
+      "bottom": 561.7,
+      "words": 142
+    },
+    {
+      "page": 3,
+      "pictures": 1,
+      "bottom": 543.0,
+      "words": 139
+    },
+    {
+      "page": 4,
+      "pictures": 1,
+      "bottom": 567.5,
+      "words": 152
+    },
+    {
+      "page": 5,
+      "pictures": 1,
+      "bottom": 594.0,
+      "words": 135
+    },
+    {
+      "page": 6,
+      "pictures": 1,
+      "bottom": 582.1,
+      "words": 126
+    },
+    {
+      "page": 7,
+      "pictures": 1,
+      "bottom": 582.1,
+      "words": 124
+    },
+    {
+      "page": 8,
+      "pictures": 1,
+      "bottom": 582.1,
+      "words": 147
+    },
+    {
+      "page": 9,
+      "pictures": 1,
+      "bottom": 549.8,
+      "words": 177
+    },
+    {
+      "page": 10,
+      "pictures": 1,
+      "bottom": 474.4,
+      "words": 119
+    },
+    {
+      "page": 11,
+      "pictures": 1,
+      "bottom": 533.9,
+      "words": 163
+    },
+    {
+      "page": 12,
+      "pictures": 1,
+      "bottom": 602.6,
+      "words": 155
+    },
+    {
+      "page": 13,
+      "pictures": 1,
+      "bottom": 595.5,
+      "words": 162
+    },
+    {
+      "page": 14,
+      "pictures": 1,
+      "bottom": 537.9,
+      "words": 164
+    },
+    {
+      "page": 15,
+      "pictures": 1,
+      "bottom": 494.3,
+      "words": 139
+    },
+    {
+      "page": 16,
+      "pictures": 1,
+      "bottom": 618.5,
+      "words": 156
+    },
+    {
+      "page": 17,
+      "pictures": 1,
+      "bottom": 613.8,
+      "words": 170
+    },
+    {
+      "page": 18,
+      "pictures": 1,
+      "bottom": 594.0,
+      "words": 126
+    },
+    {
+      "page": 19,
+      "pictures": 1,
+      "bottom": 515.4,
+      "words": 130
+    },
+    {
+      "page": 20,
+      "pictures": 1,
+      "bottom": 510.1,
+      "words": 116
+    },
+    {
+      "page": 21,
+      "pictures": 1,
+      "bottom": 494.2,
+      "words": 123
+    },
+    {
+      "page": 22,
+      "pictures": 1,
+      "bottom": 538.6,
+      "words": 155
+    },
+    {
+      "page": 23,
+      "pictures": 1,
+      "bottom": 579.2,
+      "words": 161
+    },
+    {
+      "page": 24,
+      "pictures": 1,
+      "bottom": 583.6,
+      "words": 154
+    },
+    {
+      "page": 25,
+      "pictures": 1,
+      "bottom": 510.1,
+      "words": 136
+    },
+    {
+      "page": 26,
+      "pictures": 1,
+      "bottom": 558.4,
+      "words": 177
+    },
+    {
+      "page": 27,
+      "pictures": 1,
+      "bottom": 510.1,
+      "words": 150
+    },
+    {
+      "page": 28,
+      "pictures": 1,
+      "bottom": 586.1,
+      "words": 148
+    },
+    {
+      "page": 29,
+      "pictures": 1,
+      "bottom": 522.0,
+      "words": 149
+    },
+    {
+      "page": 30,
+      "pictures": 1,
+      "bottom": 563.2,
+      "words": 155
+    },
+    {
+      "page": 31,
+      "pictures": 1,
+      "bottom": 527.4,
+      "words": 143
+    },
+    {
+      "page": 32,
+      "pictures": 1,
+      "bottom": 586.6,
+      "words": 148
+    },
+    {
+      "page": 33,
+      "pictures": 1,
+      "bottom": 546.5,
+      "words": 143
+    },
+    {
+      "page": 34,
+      "pictures": 1,
+      "bottom": 555.4,
+      "words": 137
+    },
+    {
+      "page": 35,
+      "pictures": 1,
+      "bottom": 558.4,
+      "words": 161
+    }
+  ],
+  "Речь_render": [
+    {
+      "page": 1,
+      "pictures": 0,
+      "bottom": 726.0,
+      "words": 220
+    },
+    {
+      "page": 2,
+      "pictures": 0,
+      "bottom": 600.0,
+      "words": 188
+    },
+    {
+      "page": 3,
+      "pictures": 0,
+      "bottom": 672.4,
+      "words": 205
+    },
+    {
+      "page": 4,
+      "pictures": 0,
+      "bottom": 575.8,
+      "words": 190
+    },
+    {
+      "page": 5,
+      "pictures": 0,
+      "bottom": 648.3,
+      "words": 232
+    },
+    {
+      "page": 6,
+      "pictures": 0,
+      "bottom": 720.7,
+      "words": 222
+    },
+    {
+      "page": 7,
+      "pictures": 0,
+      "bottom": 624.1,
+      "words": 176
+    },
+    {
+      "page": 8,
+      "pictures": 0,
+      "bottom": 624.1,
+      "words": 204
+    },
+    {
+      "page": 9,
+      "pictures": 0,
+      "bottom": 696.6,
+      "words": 233
+    },
+    {
+      "page": 10,
+      "pictures": 0,
+      "bottom": 672.4,
+      "words": 215
+    },
+    {
+      "page": 11,
+      "pictures": 0,
+      "bottom": 672.4,
+      "words": 191
+    },
+    {
+      "page": 12,
+      "pictures": 0,
+      "bottom": 479.2,
+      "words": 138
+    }
+  ],
+  "verified_three_video_hyperlinks_per_story": true,
+  "video_verification": "105 dated links, three distinct recordings per story. Publisher pages, individual video metadata, publication or filming dates and descriptions checked. Related and archive recordings are labelled. Full playback of all videos was not independently verified.",
+  "photo_verification": "35 horizontal images embedded and rendered. No within-issue duplicates or matches against 363 archive images from 24 dated folders; exact image content and cropped fingerprints compared.",
+  "legal_verification": "Official registry pages, latest additions and targeted checks consulted. The complete foreign-agent and undesirable-organization exports returned HTTP 503. The FSB federal list dated 24.11.2026 was retrieved via HTTP and read; complete Ministry of Justice registry-level verification could not be certified.",
+  "distinct_video_urls": 102,
+  "video_pages_without_dates": [],
+  "video_pages_without_marker": [],
+  "speech_estimated_minutes_at_130_145_wpm": [
+    16.4,
+    18.2
+  ],
+  "issue_date": "2026-12-12",
+  "timezone": "Europe/Moscow",
+  "repository_branch": "main",
+  "repository_rules_head": "4cace8fb51775bb4145078c447da0ae309051572",
+  "nominal_window": [
+    "2026-12-11T12:00:00+03:00",
+    "2026-12-12T12:00:00+03:00"
+  ],
+  "window_tolerance_hours": 2,
+  "candidates": 898,
+  "fetched_source_pages": 88,
+  "parsed_source_pages": 80,
+  "article_created": false,
+  "publication_clearance": "incomplete_legal_registry_verification",
+  "legal_registry_verification_complete": false,
+  "visual_review": {
+    "digest_pages": 35,
+    "speech_pages": 12,
+    "all_pages_inspected": true,
+    "clipped_text_found": false,
+    "photos_opened_and_rendered": 35
+  },
+  "photo_duplicate_check": {
+    "photos": 35,
+    "archive_photos": 363,
+    "archive_folders": 24,
+    "within_issue": [],
+    "archive_matches": []
+  },
+  "speech_all_digest_stories": 35,
+  "speech_paragraph_sentence_range": [
+    4,
+    8
+  ],
+  "announcement_estimated_seconds_at_130_145_wpm": [
+    15.3,
+    17.1
+  ],
+  "limitations": [
+    "Complete Ministry of Justice foreign-agent, undesirable-organization and extremist-organization exports returned HTTP 503. The official foreign-agent registry interface loaded without records, and a search and one reload did not return entries. The FSB federal list dated 24.11.2026 was retrieved via HTTP and checked. Current agency reporting, the 11 December foreign-agent update and targeted searches were consulted, but complete registry-level marking verification could not be certified. No publication clearance is claimed.",
+    "105 video links refer to 102 distinct recordings, with three different recordings per story. Publisher pages, individual metadata, dates and descriptions were checked. Full playback of every recording was not independently verified. Archive and related recordings are explicitly labelled."
+  ]
+}

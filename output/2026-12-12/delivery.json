@@ -1,0 +1,21 @@
+{
+  "issue_date": "2026-12-12",
+  "status": "sent_verified_in_gmail",
+  "sent_at": "2026-12-12T12:45:45+03:00",
+  "attachments": [
+    {
+      "filename": "Новости_2026-12-12.docx",
+      "bytes": 4450039,
+      "sha256": "5bdcded79b443835f1e892a9d7ba7edad17a5573d62394376aa99e3dcd896e2d"
+    },
+    {
+      "filename": "Речь_2026-12-12.docx",
+      "bytes": 46506,
+      "sha256": "dd918664e5da87b217b09be08fbb191f89ba26d9b7a1f880010011611b9f785e"
+    }
+  ],
+  "duplicate_check": "No prior sent message for this issue was found immediately before sending. The new sent message was read back and its subject, recipient, SENT label and both attachment names and sizes were verified.",
+  "publication_clearance": "incomplete_legal_registry_verification",
+  "legal_registry_verification_complete": false,
+  "full_video_playback_verified": false
+}

@@ -1,0 +1,24 @@
+{
+  "issue_date": "2026-12-13",
+  "email_status": "sent",
+  "sent_at_moscow": "2026-12-13T12:42:59+03:00",
+  "subject": "Новости и речь — 13.12.2026",
+  "attachments": [
+    {
+      "filename": "Новости_2026-12-13.docx",
+      "bytes": 4302832,
+      "sha256": "581fa056aa2f72f1df9c63372252185d9e4dcc2ad6371b372a00725c72f4d0af"
+    },
+    {
+      "filename": "Речь_2026-12-13.docx",
+      "bytes": 46854,
+      "sha256": "fbd4cb7ae6df7ee334ed79f0d89baa49472c0f8cceaff08381362fe99dbda8f4"
+    }
+  ],
+  "sent_label_verified": true,
+  "recipient_header_verified": true,
+  "attachment_names_and_sizes_verified": true,
+  "recipient_inbox_delivery_confirmed": false,
+  "publication_clearance": "incomplete_legal_registry_verification",
+  "repeat_send_performed": false
+}
